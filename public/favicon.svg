@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PROJECT MIURA">
+  <rect width="64" height="64" rx="8" fill="#080D16"/>
+  <g fill="none" stroke="#36C5E8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 22 L24 16 L38 22 L52 16"/>
+    <path d="M10 34 L24 28 L38 34 L52 28"/>
+    <path d="M10 46 L24 40 L38 46 L52 40"/>
+    <path d="M24 16 L24 28 L24 40 M38 22 L38 34 L38 46" stroke="#F0B45A"/>
+    <path d="M10 22 L10 46 M52 16 L52 40" stroke="#93A4B8" stroke-width="1.6"/>
+  </g>
+</svg>

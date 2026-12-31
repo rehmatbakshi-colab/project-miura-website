@@ -1,0 +1,48 @@
+{
+  "name": "project-miura-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Official interactive engineering research website for PROJECT MIURA, investigating Miura-ori-based deployable structures for CubeSat applications.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview",
+    "check:geometry": "node --experimental-strip-types --no-warnings scripts/check-geometry.mjs",
+    "check:data": "node scripts/check-data.mjs",
+    "test": "npm run check:geometry && npm run check:data",
+    "docs:parameters": "node scripts/make-parameters-md.mjs",
+    "data:sync": "node scripts/sync-data.mjs",
+    "social-preview": "node --experimental-strip-types --no-warnings scripts/make-social-preview.mjs",
+    "test:perf": "node tests/perf.mjs",
+    "screenshots": "node tests/readme-shots.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "@fontsource/ibm-plex-sans": "^5.1.0",
+    "@fontsource/space-grotesk": "^5.1.0",
+    "@react-three/drei": "^9.117.0",
+    "@react-three/fiber": "^8.17.10",
+    "katex": "^0.16.11",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "recharts": "^2.13.3",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.3",
+    "axe-core": "^4.14.1",
+    "playwright-core": "^1.66.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.0"
+  }
+}

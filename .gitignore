@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+.vercel
+.netlify
+node_modules/.tmp/
+coverage/
+screenshots/_work/
+
+# data pipeline scratch output (the published copies live in src/data and public/data)
+data-pipeline/out/
+__pycache__/
+*.pyc
+tests/last-run.json
