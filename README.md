@@ -6,7 +6,7 @@
 
 ![PROJECT MIURA home page](docs/screenshots/home.png)
 
-> **Website:** (https://project-miura-website.vercel.app/) This README will carry the live URL once a deployment has succeeded and been checked. See [docs/DEPLOY_INSTRUCTIONS.md](docs/DEPLOY_INSTRUCTIONS.md).
+> **Website:** https://project-miura-website.vercel.app/ This README will carry the live URL once a deployment has succeeded and been checked. See [docs/DEPLOY_INSTRUCTIONS.md](docs/DEPLOY_INSTRUCTIONS.md).
 > **Status:** concept study. Everything here is calculation and simulation. Nothing has been built, tested, qualified or flown.
 
 ## 1. Introduction
