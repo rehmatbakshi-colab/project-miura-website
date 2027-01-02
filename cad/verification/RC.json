@@ -1,0 +1,86 @@
+{
+ "design": "RC",
+ "source_candidate": "C",
+ "role": "maximum solar-active area with revised hinge section (at most 64 facets)",
+ "params": {
+  "a": 27.5,
+  "b": 30.0,
+  "alpha": 70.0,
+  "R": 6,
+  "C": 6,
+  "T": 1.0,
+  "g": 0.75,
+  "beta": 75.0,
+  "ell": 0.1
+ },
+ "theta_stow": 64.68977304137903,
+ "theta_lim": 65.18977304137903,
+ "states": {
+  "stowed": {
+   "theta": 64.68977304137903,
+   "kinematic_extent": {
+    "W": 98.99755081093144,
+    "L": 98.95376753909568,
+    "H": 28.120187632051262
+   },
+   "solid_bbox": {
+    "W": 98.6726087403413,
+    "L": 97.97403464403291,
+    "H": 26.42596692285939
+   },
+   "fits_100x100x30_solid_bbox": true,
+   "interference": {
+    "max_common_volume_mm3": 0.0,
+    "pairs_tested": 54,
+    "worst_pair": null
+   }
+  },
+  "deployed": {
+   "theta": 0.0,
+   "kinematic_extent": {
+    "W": 155.04928242967486,
+    "L": 189.40555394145588,
+    "H": 1.0
+   },
+   "solid_bbox": {
+    "W": 154.2992826296749,
+    "L": 188.33444313639933,
+    "H": 1.0000001
+   },
+   "fits_100x100x30_solid_bbox": false,
+   "interference": {
+    "max_common_volume_mm3": 0.0,
+    "pairs_tested": 30,
+    "worst_pair": null
+   }
+  }
+ },
+ "cad_vs_python": {
+  "facets_cad": 36,
+  "facets_expected": 36,
+  "shape_types": 2,
+  "volume_cad_mm3": 20812.76149722895,
+  "volume_python_mm3": 20812.961595366825,
+  "volume_diff_pct": -0.0009614111713962536,
+  "top_area_cad_mm2": 26377.92043723412,
+  "top_area_python_mm2": 26377.920437234112,
+  "top_area_diff_pct": 2.220446049250313e-14,
+  "pattern_area_mm2": 27908.870837341477,
+  "panel_mass_Al_g": 56.19445604251816,
+  "density_g_per_mm3": 0.0027,
+  "hinge_pins": 60
+ },
+ "limit_check": {
+  "limit_minus_0p05": {
+   "theta": 65.13977304137903,
+   "max_common_volume_mm3": 0.0,
+   "pairs_tested": 54
+  },
+  "limit_plus_0p30": {
+   "theta": 65.48977304137902,
+   "max_common_volume_mm3": 2.8206784348451204,
+   "pairs_tested": 54
+  }
+ },
+ "elapsed_s": 7.394953489303589
+}

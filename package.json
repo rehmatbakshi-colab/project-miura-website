@@ -1,23 +1,25 @@
 {
   "name": "project-miura-website",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Official interactive engineering research website for PROJECT MIURA, investigating Miura-ori-based deployable structures for CubeSat applications.",
   "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/sync-cad.mjs",
     "build": "tsc -b && vite build && node scripts/postbuild.mjs",
     "preview": "vite preview",
     "check:geometry": "node --experimental-strip-types --no-warnings scripts/check-geometry.mjs",
     "check:data": "node scripts/check-data.mjs",
-    "test": "npm run check:geometry && npm run check:data",
+    "test": "npm run check:geometry && npm run check:cad && npm run check:data",
     "docs:parameters": "node scripts/make-parameters-md.mjs",
     "data:sync": "node scripts/sync-data.mjs",
     "social-preview": "node --experimental-strip-types --no-warnings scripts/make-social-preview.mjs",
     "test:perf": "node tests/perf.mjs",
     "screenshots": "node tests/readme-shots.mjs",
-    "test:e2e": "node tests/e2e.mjs"
+    "test:e2e": "node tests/e2e.mjs",
+    "check:cad": "node --experimental-strip-types --no-warnings scripts/check-cad.mjs"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.1.0",

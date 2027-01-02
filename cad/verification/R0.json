@@ -1,0 +1,81 @@
+{
+ "design": "R0",
+ "source_candidate": "R0",
+ "role": "original reference design (does not fit the envelope)",
+ "params": {
+  "a": 60.0,
+  "b": 20.0,
+  "alpha": 56.0,
+  "R": 8,
+  "C": 8,
+  "T": 2.0,
+  "g": 0.5,
+  "beta": 60.0,
+  "ell": 0.1
+ },
+ "theta_stow": 45.70738711393797,
+ "theta_lim": 46.20738711393797,
+ "states": {
+  "stowed": {
+   "theta": 45.70738711393797,
+   "kinematic_extent": {
+    "W": 287.50948971475543,
+    "L": 159.7776051296886,
+    "H": 16.315655481219753
+   },
+   "solid_bbox": {
+    "W": 287.2865154181487,
+    "L": 158.8734914568745,
+    "H": 13.934414273796358
+   },
+   "fits_100x100x30_solid_bbox": false,
+   "interference": {
+    "max_common_volume_mm3": 0.0,
+    "pairs_tested": 176,
+    "worst_pair": null
+   }
+  },
+  "deployed": {
+   "theta": 0.0,
+   "kinematic_extent": {
+    "W": 397.93803482642,
+    "L": 193.5515742082448,
+    "H": 2.0
+   },
+   "solid_bbox": {
+    "W": 397.43803502642004,
+    "L": 192.61121117557167,
+    "H": 2.0000001
+   },
+   "fits_100x100x30_solid_bbox": false
+  }
+ },
+ "cad_vs_python": {
+  "facets_cad": 64,
+  "facets_expected": 64,
+  "shape_types": 2,
+  "volume_cad_mm3": 92845.6274305183,
+  "volume_python_mm3": 92846.360811031,
+  "volume_diff_pct": -0.0007898861153932124,
+  "top_area_cad_mm2": 61129.38505940325,
+  "top_area_python_mm2": 61129.38505940326,
+  "top_area_diff_pct": -2.220446049250313e-14,
+  "pattern_area_mm2": 63670.0855722272,
+  "panel_mass_Al_g": 250.68319406239942,
+  "density_g_per_mm3": 0.0027,
+  "hinge_pins": 112
+ },
+ "limit_check": {
+  "limit_minus_0p05": {
+   "theta": 46.15738711393797,
+   "max_common_volume_mm3": 0.0,
+   "pairs_tested": 176
+  },
+  "limit_plus_0p30": {
+   "theta": 46.507387113937966,
+   "max_common_volume_mm3": 3.623553887437123,
+   "pairs_tested": 176
+  }
+ },
+ "elapsed_s": 17.813052892684937
+}

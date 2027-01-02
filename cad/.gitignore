@@ -1,0 +1,6 @@
+# Regenerable working output. The approved downloads are committed in release/; the model files the website viewer loads are committed in public/models/.
+step/
+stl/
+glb/
+__pycache__/
+*.pyc
