@@ -11,6 +11,9 @@
 | Local load figures | `npm run test:perf` |
 | Regenerate README screenshots | `npm run build && npm run screenshots` |
 | Regenerate the social preview | `npm run social-preview` |
+| Rebuild the CAD and its downloads | `cd cad && python3 build_all.py R1p R2 RA RC R0 && python3 drawings.py && python3 make_release.py` (needs cadquery; see `cad/README.md`) |
+| Check browser kinematics against the CAD | `npm run check:cad` |
+| Quick browser test pass (desktop only) | `QUICK=1 CHROME_PATH=/path/to/chrome npm run test:e2e` (release runs use no `QUICK`) |
 
 ## Changing a design parameter (for example the land ℓ)
 
@@ -42,5 +45,5 @@ Add the file in `src/pages`, a lazy route in `src/App.tsx`, a nav entry in `src/
 
 - Never present a placeholder or unverified value without its status.
 - Do not remove an unfavourable result to improve the story. Add context instead.
-- Do not publish research files, drawings, animations or documents that the owner has not approved; the repository ships datasets and scripts only.
+- Do not publish research files, drawings, animations or documents that the owner has not approved. The repository ships datasets, scripts and, since 2.0, the four CAD download files in `cad/release/` (three zips and the drawing PDF). Any other file added to `scripts/sync-cad.mjs` needs the owner's approval first.
 - No keys, credentials or personal details in the repository. The site has no backend and needs no secrets.

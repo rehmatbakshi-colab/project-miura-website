@@ -37,3 +37,29 @@ None for R1′. `fea_r0.json` holds R0 results from the earlier study and is lab
 ## Status vocabulary
 
 requirement (from the brief) · calculated (computed from other rows) · assumption (chosen) · placeholder (stand-in needing a source) · unverified (from a source that has not been checked).
+
+# Version 2.0 additions
+
+Version 2.0 adds a design-space search, a second design (R2), parametric CAD and a viewer built from that CAD. The R1′ methods above are unchanged. Detail and results: `docs/OPTIMISATION_REPORT.md`; baseline checks: `docs/BASELINE_RECONSTRUCTION.md`; CAD: `cad/README.md`.
+
+## Four areas
+
+Physical (pattern) area, projected area, solar-active area and effective illuminated area are separate quantities and are never mixed in a comparison. The definitions are on the Design optimisation page and in the optimisation report.
+
+## Design-space search
+
+`data-pipeline/v2_sweep.py` evaluates a full-factorial grid over α, a, b, T and every rows × columns count that can fit, for three hinge gaps, using the closed-form thick-panel limit from version 1. Each design is packed at its limit minus 0.5°. Constraints (envelope, 300 g mass, 1 mm robust margin, T ≥ 1 mm, ≤ 64 facets, stowed x-compaction ≥ 0.30) are applied after the evaluation, so that every selection set comes from the same table. Pareto sets are taken over physical area, solar-active area, mass and facet count. No weighted score is used and no design is selected on area alone.
+
+Two hinge sections are searched and reported separately: the R1′ section (gap 0.5 mm, bevel 70°) and a revised section (gap 0.5 to 1 mm, bevel up to 75°). The headline improvement depends on the revised section, which has not been designed in detail.
+
+## Shortlist checks (`v2_select.py`, `v2_perf.py`)
+
+For the named candidates: a 3-D separating-axis interference scan of the thick panels, a hinge-hardware contact check, the solid bounding box, and the land headroom (how much the land could grow at zero stow margin before the pack stops fitting 100 mm). Solar power uses the version 1 z-buffer self-shading method over 60 sun directions; drag lifetime uses the version 1 tumbling-area and decay model; structural results are scalings from mass and centroid distance, not stress analysis.
+
+## CAD (`cad/`)
+
+`miura_cad.py` builds each design with CadQuery from the same vertex equations and thick-panel section as the analysis, in four rigid fold states. It then checks the solid against the Python model: panel volume, top-face area, interference at each state, and interference just below and above the fold limit. `npm run check:cad` compares the website's kinematics with the CAD poses (69 checks) so that the viewer and the CAD cannot drift apart. The CAD is a model of panels and hinge-axis markers only; there is no hinge hardware, mechanism, release or actuator.
+
+## Reproducibility
+
+`data-pipeline/run_all.sh` now runs both parts; `WITH_CAD=1` adds the CAD rebuild. `scripts/sync-cad.mjs` copies the four approved download files from `cad/release/` into the build.
