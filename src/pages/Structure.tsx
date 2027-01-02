@@ -1,6 +1,7 @@
 import { Callout, DataTable, Page, type Col } from '../components/ui'
 import { FeaFreqFigure } from '../charts/Charts'
 import { fea } from '../data'
+import { perfOf, BASELINE, SELECTED } from '../lib/designs'
 
 type HS = { k: number; f1_tip_held_coarse_Hz: number; f1_root_only_Hz: number; strip_stress_MPa: Record<string, number>; hinge_force_N: Record<string, number> }
 const hs = fea.hinge_sensitivity as unknown as HS[]
@@ -14,7 +15,7 @@ const cols: Col<R>[] = [
 
 export default function Structure() {
   return (
-    <Page title="Structural analysis" lead={<>There is no structural analysis of R1′. The only finite-element results in this project belong to the earlier R0 design. They are shown here, labelled, because they show what kind of result a structural study would produce and where the sensitivities lie.</>}>
+    <Page title="Structural analysis" lead={<>There is no structural analysis of R1′ or of the optimised design R2. The only finite-element results in this project belong to the earlier R0 design. They are shown here, labelled, because they show what kind of result a structural study would produce and where the sensitivities lie.</>}>
       <Callout title="These results are for R0, not R1′" kind="neg"><p style={{ margin: 0 }}>{fea.applies_to}</p></Callout>
 
       <h2 id="r0" className="mt-10">R0 reference results</h2>
@@ -27,7 +28,21 @@ export default function Structure() {
         <li>The two boundary conditions differ by a factor of seven at k = 1 (175 Hz with the tip held, 23.9 Hz with the root only), so a single quoted "first mode" depends on how the array is held.</li>
       </ul>
 
-      <h2 id="needed">What R1′ needs</h2>
+      <h2 id="r2">What changes for R2</h2>
+      <p>No finite-element model exists for R2 either. The table gives only scaling quantities that follow from mass and geometry, so that the two designs can be compared as loads on the same root. They are not stresses, deflections or margins, and no load factor is claimed because no launch vehicle is defined.</p>
+      <DataTable caption="Scaling quantities for a 1 g load normal to the wing (not an analysis)" cols={[{ key: 'q', head: 'Quantity' }, { key: 'r1', head: 'R1′', num: true }, { key: 'r2', head: 'R2', num: true }] as Col<{ q: string; r1: string; r2: string }>[]} rows={(() => {
+        const a = perfOf('R1p')!.structural_scaling, b = perfOf('R2')!.structural_scaling
+        return [
+          { q: 'Array mass (g)', r1: a.array_mass_g.toFixed(1), r2: b.array_mass_g.toFixed(1) },
+          { q: 'Centroid distance from the wing root (mm)', r1: a.wing_centroid_from_root_mm.toFixed(1), r2: b.wing_centroid_from_root_mm.toFixed(1) },
+          { q: 'Root force per g (N)', r1: a.root_force_N_per_g.toFixed(2), r2: b.root_force_N_per_g.toFixed(2) },
+          { q: 'Root moment per g (N·m)', r1: a.root_moment_Nm_per_g.toFixed(3), r2: b.root_moment_Nm_per_g.toFixed(3) },
+          { q: 'Panel bending stiffness (T³), relative to R1′', r1: '1.00', r2: b.panel_bending_stiffness_ratio_vs_R1p.toFixed(2) },
+        ]
+      })()} />
+      <p>R2 carries about {(100 * (SELECTED.mass / BASELINE.mass - 1)).toFixed(0)}% more mass with a similar lever arm, so the root moment is about {(100 * (perfOf('R2')!.structural_scaling.root_moment_Nm_per_g / perfOf('R1p')!.structural_scaling.root_moment_Nm_per_g - 1)).toFixed(0)}% higher, on panels of the same thickness. Its facets are smaller (18 × 27.5 mm against 25 × 30 mm) and its hinge lines are longer (about {(SELECTED.crease / 1000).toFixed(1)} m of crease against {(BASELINE.crease / 1000).toFixed(1)} m), so more hinge joints share the load. Whether that helps or hurts can only be found by analysis.</p>
+
+      <h2 id="needed">What R1′ and R2 need</h2>
       <ul className="bul">
         <li><strong>A finite-element model of R1′</strong>: 32 panels at 1 mm, real hinge stiffness, stowed and deployed configurations. The R0 numbers cannot be scaled to R1′ because panel thickness, facet size and stowed angle all changed.</li>
         <li><strong>A launch environment</strong> from the launch provider and dispenser. The R0 study used placeholder loads, and the 40 Hz minimum it checked against is a requirement its author had not seen. This study does not state a launch requirement.</li>

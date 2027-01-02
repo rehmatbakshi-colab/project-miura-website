@@ -25,7 +25,7 @@ export default function Geometry() {
       <p>The array is a grid of identical parallelogram facets with sides a and b and an included angle α. Straight creases run along the b edges; zigzag creases run along the a edges. Folding bends both families together.</p>
       <figure className="my-6">
         <div className="bg-bg2 border border-rule p-3 max-w-[44rem]"><CreasePattern /></div>
-        <figcaption className="mt-2 text-[.92rem] text-mute max-w-[80ch]">Flat crease pattern of R1′ (4 rows × 8 columns), drawn from the same vertex function as the 3D viewer. Cyan: zigzag creases (edge length a). Amber: straight creases (edge length b).</figcaption>
+        <figcaption className="mt-2 text-[.92rem] text-mute max-w-[80ch]">Flat crease pattern of R1′ (4 rows × 8 columns; R2 uses 7 × 9 facets of 18 × 27.5 mm with α = 70°), drawn from the same vertex function as the 3D viewer. Cyan: zigzag creases (edge length a). Amber: straight creases (edge length b).</figcaption>
       </figure>
 
       <h2 id="equations">Equations</h2>
@@ -49,8 +49,8 @@ export default function Geometry() {
       <DataTable caption="R1′ at three fold angles, from the verified model" cols={cols} rows={rows} />
       <Callout title="What the check does not cover"><p style={{ margin: 0 }}>It confirms that the equations describe a rigidly foldable zero-thickness Miura-ori. It does not show that a real, thick panel can reach these angles. At θ = 56° the width is zero, which no thick panel can do; see <Link to="/thick-panel">Thick-panel engineering</Link> for the achievable range.</p></Callout>
 
-      <h2 id="viewer">Fold the R1′ array</h2>
-      <p>The model below is built from the vertex equations, not from a CAD file (none exists). Switch between thick panels, which stop at the thick-panel limit, and the idealised surface, which does not.</p>
+      <h2 id="viewer">Fold the arrays</h2>
+      <p>The panels in this viewer are the solids from the CAD model (see <Link to="/cad">CAD development</Link>), one instance per facet, placed by the vertex equations above. A script compares every facet pose in the browser code with the pose exported from CAD; they agree to 10⁻¹³ mm. Choose R1′ (the baseline) or R2 (the optimised candidate), step through the four CAD states or use the slider, and switch between thick panels, which stop at the thick-panel limit, and the idealised surface, which does not. The equations hold for every design; only a, b, α, R and C change.</p>
       <LazyViewer height={520} variant="full" />
 
       <h2 id="sweep">Size and angles across the fold</h2>

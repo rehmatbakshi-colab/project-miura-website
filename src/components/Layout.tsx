@@ -6,7 +6,7 @@ type Item = { to: string; label: string }
 type Group = { label: string; items?: Item[]; to?: string }
 export const NAV: Group[] = [
   { label: 'Overview', items: [{ to: '/', label: 'Home' }, { to: '/engineering', label: 'Engineering overview' }] },
-  { label: 'Engineering', items: [{ to: '/geometry', label: 'Origami geometry' }, { to: '/thick-panel', label: 'Thick-panel engineering' }, { to: '/cad', label: 'CAD development' }] },
+  { label: 'Engineering', items: [{ to: '/geometry', label: 'Origami geometry' }, { to: '/thick-panel', label: 'Thick-panel engineering' }, { to: '/cad', label: 'CAD development' }, { to: '/optimisation', label: 'Design optimisation' }, { to: '/compare', label: 'Baseline vs optimised' }] },
   { label: 'Analysis', items: [{ to: '/power', label: 'Power analysis' }, { to: '/drag', label: 'Orbital drag analysis' }, { to: '/structure', label: 'Structural analysis' }] },
   { label: 'Documentation', to: '/documentation' },
   { label: 'About', to: '/about' },

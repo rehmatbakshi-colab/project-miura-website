@@ -26,7 +26,7 @@ const tipStyle = { background: '#0e1726', border: '1px solid #3a516d', color: '#
 type LineProps = {
   data: Record<string, number | null>[]; xKey: string; xLabel: string; yLabel: string; unit: string; series: Ser[]
   xDomain?: [number | 'auto', number | 'auto']; xLog?: boolean; yDomain?: [number | 'auto', number | 'auto']; yLog?: boolean; xTicks?: number[]
-  vRefs?: Ref[]; hRefs?: Ref[]; area?: { x1: number; x2: number; label: string }; markers?: boolean; dec?: number; height?: number; xDec?: number
+  vRefs?: Ref[]; hRefs?: Ref[]; area?: { x1: number; x2: number; label: string }; markers?: boolean; dec?: number; height?: number; xDec?: number; connect?: boolean
 }
 export function LineChartBase(p: LineProps) {
   const dec = p.dec ?? 2
@@ -42,7 +42,7 @@ export function LineChartBase(p: LineProps) {
         {(p.vRefs ?? []).map((r) => <ReferenceLine key={r.label} x={r.x} stroke={r.color ?? '#F0B45A'} strokeDasharray="3 3" label={{ value: r.label, fill: r.color ?? '#F0B45A', fontSize: 11, position: 'insideTopLeft', offset: 6 }} />)}
         {(p.hRefs ?? []).map((r) => <ReferenceLine key={r.label} y={r.y} stroke={r.color ?? '#93a4b8'} strokeDasharray="3 3" label={{ value: r.label, fill: r.color ?? '#93a4b8', fontSize: 11, position: 'insideBottomRight' }} />)}
         {p.series.map((s, i) => (
-          <Line key={s.key} type="linear" dataKey={s.key} name={s.name} stroke={s.color} strokeWidth={2.2} strokeDasharray={s.dash ?? DASHES[i % 4]} connectNulls={false} isAnimationActive={false}
+          <Line key={s.key} type="linear" dataKey={s.key} name={s.name} stroke={s.color} strokeWidth={2.2} strokeDasharray={s.dash ?? DASHES[i % 4]} connectNulls={!!p.connect} isAnimationActive={false}
             dot={p.markers ? (d: { cx?: number; cy?: number; index?: number }) => <MarkerDot key={d.index} cx={d.cx} cy={d.cy} shape={s.marker ?? MARKERS[i % 4]} color={s.color} /> : false}
             activeDot={{ r: 5, stroke: '#e9f0f7', strokeWidth: 1.5, fill: s.color }} />
         ))}

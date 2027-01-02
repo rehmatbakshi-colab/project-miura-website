@@ -52,6 +52,12 @@ export function facets(thDeg: number, p: Params = R1P): Facet[] {
   return out
 }
 
+/** Local frame of every facet at fold angle thDeg (same order as facets(): column i outer, row j inner). Columns f1, f2, n and origin q0 give the 4 x 4 pose of the CAD facet solid. */
+export type Frame = { q0: V3; f1: V3; f2: V3; n: V3 }
+export function facetFrames(thDeg: number, p: Params = R1P): Frame[] {
+  return facets(thDeg, p).map((f) => { const f1 = unit(sub(f.q[1], f.q[0])); return { q0: f.q[0], f1, f2: cross(f.n, f1), n: f.n } })
+}
+
 /** Closed-form thick-panel fold limit (correction workflow section 4.1). Hinge axis on the top face, land l, bevel beta from the panel normal. */
 export function thickLimit(p: Params = R1P) {
   const al = rad(p.alphaDeg), beta = rad(p.betaDeg)

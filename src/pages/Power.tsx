@@ -2,6 +2,9 @@ import { Callout, DataTable, Eq, Page, type Col } from '../components/ui'
 import { PowerHemisphereFigure, PowerPolarFigure, PowerSunFigure } from '../charts/Charts'
 import { F, f2, f3 } from '../lib/facts'
 import { power } from '../data'
+import { EffectiveFigure } from '../charts/Charts2'
+import { BASELINE, SELECTED, perfOf, pct, signed } from '../lib/designs'
+import { Link } from 'react-router-dom'
 
 type Step = { stage: string; factor: string; w: number; status: string }
 const steps: Step[] = [
@@ -39,6 +42,20 @@ export default function Power() {
       <DataTable caption="Folded array against flat array, 200 sun directions" cols={hcols} rows={hrows} />
       <Callout title="Reading the result"><p style={{ margin: 0 }}>Partial folding does not raise power compared with the same array laid flat. On average it lowers it, from 98% at θ = 10° to 49% at the stow angle. The folded array does better than the flat one only when the sun is far from the normal (more than about 75°), where the flat array collects very little anyway; that is true for 15% to 20% of directions.</p></Callout>
       <p>So folding works as a throttle: it can reduce power, and it can hold the pack small, but the evidence here does not support it as a way to gain power. Whether a throttle is useful depends on a power budget this study does not have.</p>
+
+      <h2 id="r2">R2 against R1′</h2>
+      <p>The optimised design R2 (<Link to="/compare">Baseline vs optimised</Link>) was run through the same method, with the same cell efficiency, a 0.5 mm z-buffer for shading, and 60 sun directions for the hemisphere average. The numbers are for comparing the two designs, not predictions of power: the cell efficiency is unverified and the temperature and end-of-life factors are placeholders.</p>
+      <DataTable caption="R1′ and R2, same model" cols={[{ key: 'q', head: 'Quantity' }, { key: 'r1', head: 'R1′', num: true }, { key: 'r2', head: 'R2', num: true }, { key: 'd', head: 'R2 against R1′' }] as Col<{ q: string; r1: string; r2: string; d: string }>[]} rows={(() => {
+        const a = perfOf('R1p')!, b = perfOf('R2')!, last = (x: typeof a) => x.fold_sweep[x.fold_sweep.length - 1].normal, hs = (x: typeof a) => { const h = x.hemisphere, k = Object.keys(h); return h[k[k.length - 1]].mean_lit_over_flat }
+        return [
+          { q: 'Solar-active area (mm²)', r1: BASELINE.A_active.toFixed(0), r2: SELECTED.A_active.toFixed(0), d: `${signed(pct(SELECTED.A_active, BASELINE.A_active))}%` },
+          { q: 'Flat array, sun normal: power estimate (W)', r1: a.P_flat_normal_real_W.toFixed(2), r2: b.P_flat_normal_real_W.toFixed(2), d: `${signed(pct(b.P_flat_normal_real_W, a.P_flat_normal_real_W))}%` },
+          { q: 'Stowed pack, sun normal to base: power estimate (W)', r1: last(a).power_real_W.toFixed(2), r2: last(b).power_real_W.toFixed(2), d: `${signed(pct(last(b).power_real_W, last(a).power_real_W))}%` },
+          { q: 'Stowed ÷ flat, mean over sun directions', r1: hs(a).toFixed(3), r2: hs(b).toFixed(3), d: 'R2 loses more by folding' },
+        ]
+      })()} />
+      <EffectiveFigure />
+      <p>R2 collects more when open, because it has more active area. It collects a smaller fraction of that when stowed, because its facets stand steeper (74° against 67° from the base). So the conclusion above holds for both designs, and slightly more strongly for R2: folding is a throttle, and the larger array is a gain only when it is deployed.</p>
 
       <h2 id="limits">Limitations</h2>
       <ul className="bul">

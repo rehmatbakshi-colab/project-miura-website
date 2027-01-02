@@ -2,6 +2,9 @@ import { Callout, DataTable, Eq, KV, Page, type Col } from '../components/ui'
 import { DragAreaFigure, DragLifeFigure } from '../charts/Charts'
 import { F, f1, f2 } from '../lib/facts'
 import { drag } from '../data'
+import { LifeFigure } from '../charts/Charts2'
+import { perfOf } from '../lib/designs'
+import { perf2 } from '../data'
 
 const cfgs = Object.keys(drag.life) as (keyof typeof drag.life)[]
 type L = { cfg: string; area: number; f70: number; f100: number; f150: number; f200: number }
@@ -50,6 +53,22 @@ export default function Drag() {
       <p>If the satellite did not tumble but held an attitude, the answer would depend far more on the attitude than on the array:</p>
       <DataTable caption="Lifetime with the array open flat, by attitude" cols={acols} rows={arows} />
       <p>Flying nose-on gives a lifetime more than four times the tumbling value, which is a far larger lever than opening the array. The drag figure for an array of this size, about {F.areaPct.toFixed(0)}% of the target area, is small because the array is small.</p>
+
+      <h2 id="r2">R2 against R1′</h2>
+      <p>The same decay integration was run for the optimised design R2, and for R1′ again as a cross-check, with a separate script ({'data-pipeline/v2_perf.py'}) that uses {perf2.drag_assumptions.tumbling_directions} tumbling directions and a single atmosphere profile. The R1′ result matches the table above.</p>
+      <DataTable caption="Tumbling mean area and lifetime at F10.7 = 150" cols={[{ key: 'q', head: 'Quantity' }, { key: 'r1', head: 'R1′', num: true }, { key: 'r2', head: 'R2', num: true }] as Col<{ q: string; r1: string; r2: string }>[]} rows={(() => {
+        const a = perfOf('R1p')!.drag, b = perfOf('R2')!.drag
+        return [
+          { q: 'Total mass (kg)', r1: a.m_total_kg.toFixed(3), r2: b.m_total_kg.toFixed(3) },
+          { q: 'Tumbling area, stowed (m²)', r1: a.A_tumble_stowed_m2.toFixed(5), r2: b.A_tumble_stowed_m2.toFixed(5) },
+          { q: 'Tumbling area, open flat (m²)', r1: a.A_tumble_open_m2.toFixed(5), r2: b.A_tumble_open_m2.toFixed(5) },
+          { q: 'Lifetime, stowed (yr)', r1: a.life_yr_stowed['150'].toFixed(2), r2: b.life_yr_stowed['150'].toFixed(2) },
+          { q: 'Lifetime, open flat (yr)', r1: a.life_yr_open['150'].toFixed(2), r2: b.life_yr_open['150'].toFixed(2) },
+          { q: 'Open against stowed', r1: `${a.open_vs_stowed_pct_F150.toFixed(1)}%`, r2: `${b.open_vs_stowed_pct_F150.toFixed(1)}%` },
+        ]
+      })()} />
+      <LifeFigure />
+      <p>A larger array gives a larger lever: opening R2 shortens the lifetime by about {Math.abs(perfOf('R2')!.drag.open_vs_stowed_pct_F150).toFixed(0)}%, against about {Math.abs(perfOf('R1p')!.drag.open_vs_stowed_pct_F150).toFixed(0)}% for R1′. Attitude and solar activity still matter several times more. The assumptions and limitations below apply to both.</p>
 
       <h2 id="limits">Limitations</h2>
       <ul className="bul">

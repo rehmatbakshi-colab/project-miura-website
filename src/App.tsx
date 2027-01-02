@@ -7,6 +7,8 @@ const Engineering = lazy(() => import('./pages/Engineering'))
 const Geometry = lazy(() => import('./pages/Geometry'))
 const ThickPanel = lazy(() => import('./pages/ThickPanel'))
 const Cad = lazy(() => import('./pages/Cad'))
+const Optimisation = lazy(() => import('./pages/Optimisation'))
+const Compare = lazy(() => import('./pages/Compare'))
 const Power = lazy(() => import('./pages/Power'))
 const Drag = lazy(() => import('./pages/Drag'))
 const Structure = lazy(() => import('./pages/Structure'))
@@ -24,6 +26,8 @@ export default function App() {
           <Route path="/geometry" element={<Geometry />} />
           <Route path="/thick-panel" element={<ThickPanel />} />
           <Route path="/cad" element={<Cad />} />
+          <Route path="/optimisation" element={<Optimisation />} />
+          <Route path="/compare" element={<Compare />} />
           <Route path="/power" element={<Power />} />
           <Route path="/drag" element={<Drag />} />
           <Route path="/structure" element={<Structure />} />

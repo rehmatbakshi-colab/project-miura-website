@@ -109,3 +109,7 @@ main a.btn { text-decoration: none; }
 .eq-block:focus-visible { outline-offset: 0; }
 
 }
+
+/* dimension labels drawn over the 3D view */
+.dimlabel { display: inline-block; padding: 1px 6px; background: rgba(11, 19, 32, 0.82); border: 1px solid #3a516d; color: #e9f0f7; font: 500 12px/1.3 'IBM Plex Mono', monospace; white-space: nowrap; }
+.dimlabel.strong { color: #36C5E8; border-color: #36C5E8; font-size: 13px; }
