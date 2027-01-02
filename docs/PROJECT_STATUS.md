@@ -4,7 +4,7 @@ Version 2.0.0, developed on the branch `miura-2.0` (branched from `main` at 7be1
 
 **Approvals given by the owner on 2 January 2027:** push and merge to `main`; the four CAD files in `cad/release/` as public downloads; R2 as the design the site calls "optimised". The content licence is still undecided.
 
-**Deployment: not verified in this file.** The owner reports that version 1.0.0 is live at https://project-miura-website.vercel.app/ with the repository connected to Vercel, so the merge triggers a production deploy. Whether the new version is live has to be confirmed by opening the address; this file is not edited to claim it until that has been done. Until then treat deployment as unverified.
+**Deployment: build reported complete by Vercel; live site not verified.** The owner reports that version 1.0.0 is live at https://project-miura-website.vercel.app/ with the repository connected to Vercel, so the merge triggers a production deploy. Whether the new version is live has to be confirmed by opening the address; this file is not edited to claim it until that has been done. Until then treat deployment as unverified.
 
 ## 1. Existing status (before 2.0)
 
@@ -75,7 +75,7 @@ Existing repository `rehmatbakshi-colab/project-miura-website` only; no new repo
 
 ## 10. Deployment status
 
-Merge to `main` triggers the existing Vercel production deploy (no configuration change). **Not verified:** the live address has not been opened and checked for the 2.0 headings, viewer, downloads and console, so no claim is made that it is live.
+Merged to `main` (commit f19eb1c, 2 January 2027), which triggers the existing Vercel production deploy (no configuration change). GitHub shows Vercel's commit status for f19eb1c as "Deployment has completed" (state: success). **Not verified:** the live address could not be opened from the build environment (the fetch tool refuses it and web search does not list it), so the 2.0 headings, viewer, downloads and console have not been checked on the live site. No claim is made that the new version is live until that is done.
 
 ## 11. Remaining problems
 
