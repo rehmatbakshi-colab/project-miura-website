@@ -47,7 +47,7 @@ Compiled 2026-12-30. Original files were not modified; working copies and genera
 | `cad/miura_cad.py`, `build_all.py`, `drawings.py`, `make_release.py` | Parametric CAD source and build scripts (CadQuery) | code | in the repository | The editable source; no GUI-native file exists |
 | `cad/verification/*.json` | CAD-against-analysis checks, five designs | data | in the repository | Read by `npm run check:cad` |
 | `cad/drawings/` | First-issue drawing sheets (PDF, SVG) | drawings | in the repository | No tolerances; not for manufacture |
-| `cad/release/*.zip`, `*.pdf` | The four approved downloads: STEP, STL, GLB zips for R1′ and R2, and the drawing PDF | 3D models, drawings | **website downloads (need owner approval before the live site carries them)** | About 7 MB in total |
+| `cad/release/*.zip`, `*.pdf` | The four approved downloads: STEP, STL, GLB zips for R1′ and R2, and the drawing PDF | 3D models, drawings | **website downloads (approved by the owner on 2 January 2027)** | About 7 MB in total |
 | `cad/step/`, `cad/stl/`, `cad/glb/` | Working output for five designs | 3D models | no (git-ignored, rebuildable) | About 75 MB |
 | `public/models/` | Model descriptors and facet GLBs read by the viewer | 3D models | served as site assets | About 112 kB |
 | `public/img/viewer/` | Four fixed renders for browsers without WebGL | images | served as site assets | About 120 kB |

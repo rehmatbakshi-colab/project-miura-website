@@ -1,8 +1,10 @@
 # Project status
 
-Version 2.0.0, prepared on the local branch `miura-2.0` (branched from `main` at 7be1441). Last updated 2 January 2027.
+Version 2.0.0, developed on the branch `miura-2.0` (branched from `main` at 7be1441) and merged to `main` on 2 January 2027 with the owner's approval. Last updated 2 January 2027.
 
-**Deployment: not done, not verified.** Nothing from this branch has been pushed, merged or deployed. The owner reports that version 1.0.0 is live at https://project-miura-website.vercel.app/ with the repository connected to Vercel; that address could not be opened from the build environment, so the state of the live site is not verified here. Merging to `main` triggers a Vercel production deploy (and would publish the CAD downloads), so it waits for the owner's approval.
+**Approvals given by the owner on 2 January 2027:** push and merge to `main`; the four CAD files in `cad/release/` as public downloads; R2 as the design the site calls "optimised". The content licence is still undecided.
+
+**Deployment: not verified in this file.** The owner reports that version 1.0.0 is live at https://project-miura-website.vercel.app/ with the repository connected to Vercel, so the merge triggers a production deploy. Whether the new version is live has to be confirmed by opening the address; this file is not edited to claim it until that has been done. Until then treat deployment as unverified.
 
 ## 1. Existing status (before 2.0)
 
@@ -49,7 +51,7 @@ The brief's preliminary values for R0 were reproduced, with one difference of de
 
 ## 6. Selected design (R2)
 
-7 × 9 = 63 facets of 18 × 27.5 mm, α 70°, T 1 mm, gap 0.75 mm, bevel 75°, land 0.10 mm (placeholder). Fold limit 65.19°, stowed at 64.69° into 97.198 × 96.698 × 25.86 mm (CAD solid bounding box 96.873 × 95.776 × 24.166 mm, panels only). Flat 152.2 × 198.7 mm. 29,304 mm² physical (49% of the 60,000 mm² target), 17,763 mm² active, 187.4 g. Selected by a stated rule (largest physical area among designs that keep active area at or above R1′, ≤ 64 facets, T ≥ 1 mm, Miura regime, ≤ 300 g, 1 mm robust margin); a different rule selects C. **The owner has not yet confirmed R2 as the basis of "optimised".**
+7 × 9 = 63 facets of 18 × 27.5 mm, α 70°, T 1 mm, gap 0.75 mm, bevel 75°, land 0.10 mm (placeholder). Fold limit 65.19°, stowed at 64.69° into 97.198 × 96.698 × 25.86 mm (CAD solid bounding box 96.873 × 95.776 × 24.166 mm, panels only). Flat 152.2 × 198.7 mm. 29,304 mm² physical (49% of the 60,000 mm² target), 17,763 mm² active, 187.4 g. Selected by a stated rule (largest physical area among designs that keep active area at or above R1′, ≤ 64 facets, T ≥ 1 mm, Miura regime, ≤ 300 g, 1 mm robust margin); a different rule selects C. The owner confirmed R2 as the basis of "optimised" on 2 January 2027.
 
 ## 7. CAD files
 
@@ -69,15 +71,15 @@ Twelve pages (new: *Design optimisation and area improvement*, *Baseline vs opti
 
 ## 9. GitHub changes
 
-Existing repository `rehmatbakshi-colab/project-miura-website` only; no new repository; private, not made public. All 2.0 work is on the local branch `miura-2.0`, committed in several commits; **not pushed**. README, `docs/PROJECT_STATUS.md`, methodology, file inventory, development log, maintenance guide, parameter table, optimisation report, baseline reconstruction, release notes and `cad/README.md` are updated or added. `vercel.json` is unchanged; the existing build command runs `scripts/sync-cad.mjs` (copies the four approved files into the build).
+Existing repository `rehmatbakshi-colab/project-miura-website` only; no new repository; private, not made public. All 2.0 work was committed on the branch `miura-2.0` (four commits plus this approvals update) and merged to `main` by fast-forward. README, `docs/PROJECT_STATUS.md`, methodology, file inventory, development log, maintenance guide, parameter table, optimisation report, baseline reconstruction, release notes and `cad/README.md` are updated or added. `vercel.json` is unchanged; the existing build command runs `scripts/sync-cad.mjs` (copies the four approved files into the build).
 
 ## 10. Deployment status
 
-Not deployed. The live address has not been opened from here; no claim is made about what it currently shows.
+Merge to `main` triggers the existing Vercel production deploy (no configuration change). **Not verified:** the live address has not been opened and checked for the 2.0 headings, viewer, downloads and console, so no claim is made that it is live.
 
 ## 11. Remaining problems
 
-- Owner approvals needed: merge to `main` (triggers the Vercel production deploy); the four CAD files becoming public downloads; the content licence; R2 as the basis of "optimised".
+- Owner decisions still open: the content licence (the text, figures and data have no licence chosen; CC BY 4.0 is proposed).
 - R2's gain needs a designed hinge section (gap 0.75 mm, bevel 75°).
 - Land (0.10 mm) and the 6 to 12 µm headroom are placeholders and unreviewed tolerances; manufacturer values are needed.
 - No hinge hardware, mechanism, release or actuator design; hinge, release and wiring masses are placeholders.
@@ -127,9 +129,8 @@ Not deployed. The live address has not been opened from here; no claim is made a
 
 - [x] Existing repository used; the owner's other two repositories untouched; repository private
 - [x] Documentation and status files updated; no secrets or temporary files in the commits; large working output excluded
-- [ ] Branch pushed
-- [ ] Merged to `main`
-- [ ] Deployed and verified on the live address
+- [x] Branch pushed and merged to `main` (owner approved)
+- [ ] Deployed and verified on the live address (not verified; see section 10)
 
 ## Test evidence (production build, local, this session)
 
@@ -151,8 +152,7 @@ Headless Chrome with software WebGL on a fast connection; not field data.
 
 ## Next steps for the owner
 
-1. Read `docs/OPTIMISATION_REPORT.md` and decide whether R2 (or C) is the design to present as "optimised".
-2. Approve or refuse the four CAD download files (`cad/release/`) as public downloads.
-3. Approve pushing `miura-2.0` (the push may create a Vercel preview build; check the project's deployment protection first) and merging to `main`.
-4. After the merge, open the live address and send it as plain text so the new version can be checked: the headings, the viewer, the downloads and the console.
-5. Replace the land placeholder and hinge masses with real values when a manufacturer or design exists, and re-run `data-pipeline/run_all.sh`.
+1. Open https://project-miura-website.vercel.app/ after Vercel finishes building (the Vercel dashboard shows the state of the latest production deployment) and check `/optimisation`, `/compare` and the four downloads on `/cad`. If it shows the old site, check the deployment log in Vercel.
+2. Send the live address as plain text in a message so the new version can be checked from here.
+3. Choose a content licence (or leave it as all rights reserved).
+4. Replace the land placeholder and hinge masses with real values when a manufacturer or design exists, and re-run `data-pipeline/run_all.sh`.

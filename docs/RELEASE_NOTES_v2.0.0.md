@@ -1,4 +1,4 @@
-# Project Miura 2.0.0 (prepared on branch `miura-2.0`)
+# Project Miura 2.0.0 (merged to `main` on 2 January 2027)
 
 Second release: an area-optimisation study, a second design (R2), parametric CAD, and a viewer built from the CAD. Version 1.0.0 content and the R1′ baseline are unchanged.
 

@@ -6,7 +6,7 @@
 
 ![PROJECT MIURA home page](docs/screenshots/home.png)
 
-> **Website:** https://project-miura-website.vercel.app/ serves the `main` branch. Version 2.0.0 (this README) is prepared on the branch `miura-2.0` and goes live when that branch is merged; see [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for what has and has not been verified on the live site. Deployment steps: [docs/DEPLOY_INSTRUCTIONS.md](docs/DEPLOY_INSTRUCTIONS.md).
+> **Website:** https://project-miura-website.vercel.app/ serves the `main` branch. Version 2.0.0 (this README) was merged to `main` on 2 January 2027, which triggers the Vercel deploy; see [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for what has and has not been verified on the live site. Deployment steps: [docs/DEPLOY_INSTRUCTIONS.md](docs/DEPLOY_INSTRUCTIONS.md).
 > **Status:** concept study. Everything here is calculation, simulation and CAD geometry. Nothing has been built, tested, qualified or flown.
 
 ## 1. Introduction
