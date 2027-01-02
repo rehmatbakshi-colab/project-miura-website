@@ -1,0 +1,1415 @@
+{
+ "method": "z-buffer self-shading (px 0.5 mm), cells face +z; flat reference = same facets laid flat; hemisphere = 60 Fibonacci directions",
+ "eta": 0.28,
+ "G0": 1361.0,
+ "wiring": 0.97,
+ "placeholders_temp_eol": 0.8280000000000001,
+ "designs": {
+  "R1'": {
+   "A": 19896.901741321002,
+   "frac": 0.6412320439546215,
+   "A_active": 12758.530971951534,
+   "P_flat_normal_ideal_W": 7.582311315582608,
+   "P_flat_normal_real_W": 4.7161603533075525,
+   "fold_sweep": [
+    {
+     "theta": 0.0,
+     "normal": {
+      "unshaded_mm2": 19896.901741321002,
+      "lit_mm2": 19920.0,
+      "flat_mm2": 19896.901741321002,
+      "effective_illuminated_active_mm2": 12773.342315576061,
+      "power_real_W": 4.721635330931133
+     },
+     "x30": {
+      "unshaded_mm2": 17231.22236458682,
+      "lit_mm2": 17220.0,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 11042.015796898582,
+      "power_real_W": 4.081654638485648
+     },
+     "x60": {
+      "unshaded_mm2": 9948.450870660501,
+      "lit_mm2": 9960.0,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 6386.6711577880305,
+      "power_real_W": 2.3608176654655666
+     },
+     "y30": {
+      "unshaded_mm2": 17231.22236458682,
+      "lit_mm2": 17251.5,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 11062.214606283153,
+      "power_real_W": 4.089121079897513
+     },
+     "y60": {
+      "unshaded_mm2": 9948.450870660501,
+      "lit_mm2": 9960.0,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 6386.6711577880305,
+      "power_real_W": 2.3608176654655666
+     }
+    },
+    {
+     "theta": 15.0,
+     "normal": {
+      "unshaded_mm2": 18902.43410764076,
+      "lit_mm2": 18893.75,
+      "flat_mm2": 19896.901741321002,
+      "effective_illuminated_active_mm2": 12115.27793046763,
+      "power_real_W": 4.478383410330326
+     },
+     "x30": {
+      "unshaded_mm2": 16369.988130578338,
+      "lit_mm2": 16371.0,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 10497.60979158111,
+      "power_real_W": 3.8804162651944574
+     },
+     "x60": {
+      "unshaded_mm2": 9451.217053820386,
+      "lit_mm2": 9451.0,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 6060.284047415128,
+      "power_real_W": 2.2401694534452883
+     },
+     "y30": {
+      "unshaded_mm2": 16369.988130578338,
+      "lit_mm2": 16362.0,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 10491.838703185518,
+      "power_real_W": 3.878282996219639
+     },
+     "y60": {
+      "unshaded_mm2": 9451.217053820383,
+      "lit_mm2": 9447.25,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 6057.879427250298,
+      "power_real_W": 2.2392805913724474
+     }
+    },
+    {
+     "theta": 30.0,
+     "normal": {
+      "unshaded_mm2": 15870.93881608087,
+      "lit_mm2": 15848.75,
+      "flat_mm2": 19896.901741321002,
+      "effective_illuminated_active_mm2": 10162.726356625808,
+      "power_real_W": 3.756627407183474
+     },
+     "x30": {
+      "unshaded_mm2": 13744.636196634568,
+      "lit_mm2": 13745.0,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 8813.734444156273,
+      "power_real_W": 3.2579757843197
+     },
+     "x60": {
+      "unshaded_mm2": 7935.469408040443,
+      "lit_mm2": 7930.0,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 5084.970108560148,
+      "power_real_W": 1.8796469967009983
+     },
+     "y30": {
+      "unshaded_mm2": 13744.636196634567,
+      "lit_mm2": 13725.0,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 8800.90980327718,
+      "power_real_W": 3.2532351865978817
+     },
+     "y60": {
+      "unshaded_mm2": 7935.469408040438,
+      "lit_mm2": 7924.75,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 5081.6036403293865,
+      "power_real_W": 1.8784025897990213
+     }
+    },
+    {
+     "theta": 45.0,
+     "normal": {
+      "unshaded_mm2": 10386.852213437081,
+      "lit_mm2": 10394.75,
+      "flat_mm2": 19896.901741321002,
+      "effective_illuminated_active_mm2": 6665.446788897302,
+      "power_real_W": 2.463866408443594
+     },
+     "x30": {
+      "unshaded_mm2": 8995.277882191136,
+      "lit_mm2": 8983.0,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 5760.187450844365,
+      "power_real_W": 2.1292394667547376
+     },
+     "x60": {
+      "unshaded_mm2": 8408.016173619022,
+      "lit_mm2": 5932.75,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 3804.269408771781,
+      "power_real_W": 1.4062390567059075
+     },
+     "y30": {
+      "unshaded_mm2": 8995.277882191136,
+      "lit_mm2": 9001.75,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 5772.210551668514,
+      "power_real_W": 2.133683777118942
+     },
+     "y60": {
+      "unshaded_mm2": 7094.351994454835,
+      "lit_mm2": 6148.75,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 3942.775530265979,
+      "power_real_W": 1.4574375121015464
+     }
+    },
+    {
+     "theta": 49.8307,
+     "normal": {
+      "unshaded_mm2": 7717.039807540221,
+      "lit_mm2": 7701.5,
+      "flat_mm2": 19896.901741321002,
+      "effective_illuminated_active_mm2": 4938.448586516518,
+      "power_real_W": 1.825485667729223
+     },
+     "x30": {
+      "unshaded_mm2": 7316.191256471617,
+      "lit_mm2": 6885.75,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 4415.363546660536,
+      "power_real_W": 1.632128538150555
+     },
+     "x60": {
+      "unshaded_mm2": 8813.495070329907,
+      "lit_mm2": 4897.75,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 3140.5942432787474,
+      "power_real_W": 1.160913124601805
+     },
+     "y30": {
+      "unshaded_mm2": 6683.152515345607,
+      "lit_mm2": 6669.5,
+      "flat_mm2": 17231.22236458682,
+      "effective_illuminated_active_mm2": 4276.697117155349,
+      "power_real_W": 1.5808708252833932
+     },
+     "y60": {
+      "unshaded_mm2": 5887.786318171798,
+      "lit_mm2": 4863.25,
+      "flat_mm2": 9948.450870660503,
+      "effective_illuminated_active_mm2": 3118.4717377623133,
+      "power_real_W": 1.1527355935316683
+     }
+    }
+   ],
+   "hemisphere": {
+    "15.0": {
+     "mean_lit_over_flat": 0.9613272248116063,
+     "frac_dirs_folded_better": 0.18333333333333332,
+     "mean_lit_mm2": 9563.716666666667,
+     "mean_flat_mm2": 9948.450870660501
+    },
+    "30.0": {
+     "mean_lit_over_flat": 0.8412084395987688,
+     "frac_dirs_folded_better": 0.21666666666666667,
+     "mean_lit_mm2": 8368.720833333333,
+     "mean_flat_mm2": 9948.450870660501
+    },
+    "49.831": {
+     "mean_lit_over_flat": 0.4857468996422586,
+     "frac_dirs_folded_better": 0.15,
+     "mean_lit_mm2": 4832.429166666667,
+     "mean_flat_mm2": 9948.450870660501
+    }
+   },
+   "drag": {
+    "m_total_kg": 3.8450759930231886,
+    "A_tumble_stowed_m2": 0.041835716094476595,
+    "A_tumble_open_m2": 0.046505388478529364,
+    "life_yr_stowed": {
+     "70": 14.390143737166325,
+     "100": 6.368240930869268,
+     "150": 2.5516769336071183,
+     "200": 1.4017796030116358
+    },
+    "life_yr_open": {
+     "70": 12.950034223134839,
+     "100": 5.73305954825462,
+     "150": 2.299794661190965,
+     "200": 1.264887063655031
+    },
+    "open_vs_stowed_pct_F150": -9.871244635193133,
+    "nose_on_open_m2": 0.01,
+    "broadside_open_m2": 0.05394690174132101,
+    "edge_on_open_m2": 0.03405
+   },
+   "structural_scaling": {
+    "array_mass_g": 145.07599302318857,
+    "wing_centroid_from_root_mm": 82.90375725550417,
+    "root_moment_Nm_per_g": 0.11798825355920926,
+    "root_force_N_per_g": 1.42319549155748,
+    "panel_bending_stiffness_ratio_vs_R1p": 1.0,
+    "note": "mass x 9.81 m/s2 x centroid distance for one g applied normal to the wing; no load factor is claimed, because no launch provider or vehicle is defined; not a stress or deflection result"
+   }
+  },
+  "R0": {
+   "A": 63670.0855722272,
+   "frac": 0.6626870947993974,
+   "A_active": 42193.34403348827,
+   "P_flat_normal_ideal_W": 24.263396209864343,
+   "P_flat_normal_real_W": 15.596668357953257,
+   "fold_sweep": [
+    {
+     "theta": 0.0,
+     "normal": {
+      "unshaded_mm2": 63670.08557222726,
+      "lit_mm2": 63680.0,
+      "flat_mm2": 63670.0855722272,
+      "effective_illuminated_active_mm2": 42199.91419682562,
+      "power_real_W": 15.59909700306252
+     },
+     "x30": {
+      "unshaded_mm2": 55139.91156667786,
+      "lit_mm2": 55120.0,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 36527.31266534278,
+      "power_real_W": 13.502233461193564
+     },
+     "x60": {
+      "unshaded_mm2": 31835.042786113638,
+      "lit_mm2": 31840.0,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 21099.95709841281,
+      "power_real_W": 7.79954850153126
+     },
+     "y30": {
+      "unshaded_mm2": 55139.91156667786,
+      "lit_mm2": 55149.0,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 36546.53059109196,
+      "power_real_W": 13.509337321323725
+     },
+     "y60": {
+      "unshaded_mm2": 31835.042786113638,
+      "lit_mm2": 31840.0,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 21099.95709841281,
+      "power_real_W": 7.79954850153126
+     }
+    },
+    {
+     "theta": 15.0,
+     "normal": {
+      "unshaded_mm2": 60487.7891444504,
+      "lit_mm2": 60505.0,
+      "flat_mm2": 63670.0855722272,
+      "effective_illuminated_active_mm2": 40095.882670837535,
+      "power_real_W": 14.821346799156684
+     },
+     "x30": {
+      "unshaded_mm2": 52383.96201785071,
+      "lit_mm2": 52384.5,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 34714.53211751903,
+      "power_real_W": 12.832143482363827
+     },
+     "x60": {
+      "unshaded_mm2": 30243.894572225247,
+      "lit_mm2": 30244.5,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 20042.639838660372,
+      "power_real_W": 7.408713714025194
+     },
+     "y30": {
+      "unshaded_mm2": 52383.96201785068,
+      "lit_mm2": 52399.5,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 34724.47242394102,
+      "power_real_W": 12.835817892775982
+     },
+     "y60": {
+      "unshaded_mm2": 30243.89457222521,
+      "lit_mm2": 30253.0,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 20048.27267896617,
+      "power_real_W": 7.4107958799254146
+     }
+    },
+    {
+     "theta": 30.0,
+     "normal": {
+      "unshaded_mm2": 50787.004211458836,
+      "lit_mm2": 50784.0,
+      "flat_mm2": 63670.0855722272,
+      "effective_illuminated_active_mm2": 33653.9014222926,
+      "power_real_W": 12.440083891387046
+     },
+     "x30": {
+      "unshaded_mm2": 43982.83582923062,
+      "lit_mm2": 43982.5,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 29146.635147014495,
+      "power_real_W": 10.773983730169554
+     },
+     "x60": {
+      "unshaded_mm2": 25393.50210572941,
+      "lit_mm2": 25392.75,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 16827.4477264674,
+      "power_real_W": 6.22022566621413
+     },
+     "y30": {
+      "unshaded_mm2": 43982.83582923062,
+      "lit_mm2": 43980.0,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 29144.978429277497,
+      "power_real_W": 10.773371328434196
+     },
+     "y60": {
+      "unshaded_mm2": 25393.502105729414,
+      "lit_mm2": 25392.0,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 16826.9507111463,
+      "power_real_W": 6.220041945693523
+     }
+    },
+    {
+     "theta": 45.0,
+     "normal": {
+      "unshaded_mm2": 33237.92708299867,
+      "lit_mm2": 33262.25,
+      "flat_mm2": 63670.0855722272,
+      "effective_illuminated_active_mm2": 22042.463818991255,
+      "power_real_W": 8.14794384877695
+     },
+     "x30": {
+      "unshaded_mm2": 28784.889223011647,
+      "lit_mm2": 28785.75,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 19075.945039121754,
+      "power_real_W": 7.051377301443262
+     },
+     "x60": {
+      "unshaded_mm2": 26905.651755580882,
+      "lit_mm2": 18847.25,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 12489.829347457942,
+      "power_real_W": 4.616835442697394
+     },
+     "y30": {
+      "unshaded_mm2": 28784.889223011647,
+      "lit_mm2": 28804.0,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 19088.03907860184,
+      "power_real_W": 7.055847834111382
+     },
+     "y60": {
+      "unshaded_mm2": 22701.926382255475,
+      "lit_mm2": 18153.75,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 12030.25584721456,
+      "power_real_W": 4.446955201308828
+     }
+    },
+    {
+     "theta": 45.7074,
+     "normal": {
+      "unshaded_mm2": 32123.918566209984,
+      "lit_mm2": 32128.5,
+      "flat_mm2": 63670.0855722272,
+      "effective_illuminated_active_mm2": 21291.142325262437,
+      "power_real_W": 7.87021966179168
+     },
+     "x30": {
+      "unshaded_mm2": 27820.12954744046,
+      "lit_mm2": 27818.5,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 18434.960946677034,
+      "power_real_W": 6.814439070032894
+     },
+     "x60": {
+      "unshaded_mm2": 27092.098964674,
+      "lit_mm2": 18442.0,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 12221.275402290486,
+      "power_real_W": 4.517565121395712
+     },
+     "y30": {
+      "unshaded_mm2": 27820.129547440458,
+      "lit_mm2": 27819.75,
+      "flat_mm2": 55139.91156667783,
+      "effective_illuminated_active_mm2": 18435.789305545535,
+      "power_real_W": 6.814745270900573
+     },
+     "y60": {
+      "unshaded_mm2": 22288.829761254823,
+      "lit_mm2": 17614.25,
+      "flat_mm2": 31835.04278611361,
+      "effective_illuminated_active_mm2": 11672.736159570284,
+      "power_real_W": 4.314798906818373
+     }
+    }
+   ],
+   "hemisphere": {
+    "15.0": {
+     "mean_lit_over_flat": 0.9562410581486241,
+     "frac_dirs_folded_better": 0.16666666666666666,
+     "mean_lit_mm2": 30441.975,
+     "mean_flat_mm2": 31835.042786113605
+    },
+    "30.0": {
+     "mean_lit_over_flat": 0.8219964346358987,
+     "frac_dirs_folded_better": 0.16666666666666666,
+     "mean_lit_mm2": 26168.291666666668,
+     "mean_flat_mm2": 31835.042786113605
+    },
+    "45.707": {
+     "mean_lit_over_flat": 0.558175915956919,
+     "frac_dirs_folded_better": 0.1,
+     "mean_lit_mm2": 17769.554166666665,
+     "mean_flat_mm2": 31835.042786113605
+    }
+   },
+   "drag": {
+    "m_total_kg": 4.157566064884394,
+    "A_tumble_stowed_m2": 0.0538079166844961,
+    "A_tumble_open_m2": 0.0673484663438331,
+    "life_yr_stowed": {
+     "70": 12.101300479123887,
+     "100": 5.3552361396303905,
+     "150": 2.1519507186858315,
+     "200": 1.1827515400410678
+    },
+    "life_yr_open": {
+     "70": 9.675564681724847,
+     "100": 4.287474332648871,
+     "150": 1.7193702943189597,
+     "200": 0.947296372347707
+    },
+    "open_vs_stowed_pct_F150": -20.101781170483456,
+    "nose_on_open_m2": 0.01,
+    "broadside_open_m2": 0.09772008557222721,
+    "edge_on_open_m2": 0.03405
+   },
+   "structural_scaling": {
+    "array_mass_g": 457.56606488439394,
+    "wing_centroid_from_root_mm": 198.96901741321003,
+    "root_moment_Nm_per_g": 0.8931168239537511,
+    "root_force_N_per_g": 4.488723096515905,
+    "panel_bending_stiffness_ratio_vs_R1p": 8.0,
+    "note": "mass x 9.81 m/s2 x centroid distance for one g applied normal to the wing; no load factor is claimed, because no launch provider or vehicle is defined; not a stress or deflection result"
+   }
+  },
+  "A": {
+   "A": 22250.27934004496,
+   "frac": 0.5279193025901313,
+   "A_active": 11746.351951632141,
+   "P_flat_normal_ideal_W": 8.479136450904333,
+   "P_flat_normal_real_W": 4.342010807676137,
+   "fold_sweep": [
+    {
+     "theta": 0.0,
+     "normal": {
+      "unshaded_mm2": 22250.27934004495,
+      "lit_mm2": 22275.0,
+      "flat_mm2": 22250.27934004496,
+      "effective_illuminated_active_mm2": 11759.402465195175,
+      "power_real_W": 4.34683489869348
+     },
+     "x30": {
+      "unshaded_mm2": 19269.307149778982,
+      "lit_mm2": 19275.0,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 10175.644557424781,
+      "power_real_W": 3.761402589105132
+     },
+     "x60": {
+      "unshaded_mm2": 11125.139670022474,
+      "lit_mm2": 11100.0,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 5859.904258750457,
+      "power_real_W": 2.1660995454768854
+     },
+     "y30": {
+      "unshaded_mm2": 19269.307149778982,
+      "lit_mm2": 19291.25,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 10184.223246091871,
+      "power_real_W": 3.7645736807820693
+     },
+     "y60": {
+      "unshaded_mm2": 11125.139670022474,
+      "lit_mm2": 11137.5,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 5879.7012325975875,
+      "power_real_W": 2.17341744934674
+     }
+    },
+    {
+     "theta": 15.0,
+     "normal": {
+      "unshaded_mm2": 21272.877495056164,
+      "lit_mm2": 21299.5,
+      "flat_mm2": 22250.27934004496,
+      "effective_illuminated_active_mm2": 11244.417185518501,
+      "power_real_W": 4.156471826025669
+     },
+     "x30": {
+      "unshaded_mm2": 18422.8523223129,
+      "lit_mm2": 18423.75,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 9726.253251094931,
+      "power_real_W": 3.595286171259439
+     },
+     "x60": {
+      "unshaded_mm2": 10636.43874752808,
+      "lit_mm2": 10636.75,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 5615.345641825579,
+      "power_real_W": 2.075699039671285
+     },
+     "y30": {
+      "unshaded_mm2": 17852.847287764256,
+      "lit_mm2": 17875.0,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 9436.557533798597,
+      "power_real_W": 3.48820084463057
+     },
+     "y60": {
+      "unshaded_mm2": 9649.161067119761,
+      "lit_mm2": 9662.0,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 5100.756301625849,
+      "power_real_W": 1.885482325080871
+     }
+    },
+    {
+     "theta": 30.0,
+     "normal": {
+      "unshaded_mm2": 18338.89120721403,
+      "lit_mm2": 18316.75,
+      "flat_mm2": 22250.27934004496,
+      "effective_illuminated_active_mm2": 9669.765885717788,
+      "power_real_W": 3.574405752217454
+     },
+     "x30": {
+      "unshaded_mm2": 15881.9456626864,
+      "lit_mm2": 15882.75,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 8384.810303213408,
+      "power_real_W": 3.0994250050381082
+     },
+     "x60": {
+      "unshaded_mm2": 9169.445603607015,
+      "lit_mm2": 9159.0,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 4835.212892423013,
+      "power_real_W": 1.787324841173225
+     },
+     "y30": {
+      "unshaded_mm2": 14823.149285173997,
+      "lit_mm2": 14805.0,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 7815.845274846894,
+      "power_real_W": 2.8891084478184945
+     },
+     "y60": {
+      "unshaded_mm2": 7335.556482885608,
+      "lit_mm2": 7326.75,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 3867.9327502522447,
+      "power_real_W": 1.4297720580921416
+     }
+    },
+    {
+     "theta": 45.0,
+     "normal": {
+      "unshaded_mm2": 13324.973947818135,
+      "lit_mm2": 13310.0,
+      "flat_mm2": 22250.27934004496,
+      "effective_illuminated_active_mm2": 7026.605917474648,
+      "power_real_W": 2.5973680135403012
+     },
+     "x30": {
+      "unshaded_mm2": 11539.765943576313,
+      "lit_mm2": 11535.5,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 6089.81311502846,
+      "power_real_W": 2.251084802418794
+     },
+     "x60": {
+      "unshaded_mm2": 8454.079663514256,
+      "lit_mm2": 6823.0,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 3601.993401572466,
+      "power_real_W": 1.3314682161070983
+     },
+     "y30": {
+      "unshaded_mm2": 10207.268548794495,
+      "lit_mm2": 10196.5,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 5382.929168860274,
+      "power_real_W": 1.9897868482391952
+     },
+     "y60": {
+      "unshaded_mm2": 7280.901166994144,
+      "lit_mm2": 5327.0,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 2812.2261248976297,
+      "power_real_W": 1.039532637725709
+     }
+    },
+    {
+     "theta": 54.5644,
+     "normal": {
+      "unshaded_mm2": 8573.555910938368,
+      "lit_mm2": 8568.0,
+      "flat_mm2": 22250.27934004496,
+      "effective_illuminated_active_mm2": 4523.212584592245,
+      "power_real_W": 1.6719946761843203
+     },
+     "x30": {
+      "unshaded_mm2": 7868.834709413173,
+      "lit_mm2": 7473.25,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 3945.272928081699,
+      "power_real_W": 1.4583606692103726
+     },
+     "x60": {
+      "unshaded_mm2": 9342.443557595914,
+      "lit_mm2": 4702.25,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 2482.408540604445,
+      "power_real_W": 0.9176163592539356
+     },
+     "y30": {
+      "unshaded_mm2": 6220.086637143304,
+      "lit_mm2": 6215.25,
+      "flat_mm2": 19269.30714977899,
+      "effective_illuminated_active_mm2": 3281.1504454233136,
+      "power_real_W": 1.2128693873896588
+     },
+     "y60": {
+      "unshaded_mm2": 5888.366748977915,
+      "lit_mm2": 3426.75,
+      "flat_mm2": 11125.139670022481,
+      "effective_illuminated_active_mm2": 1809.0474701507326,
+      "power_real_W": 0.6687100556272899
+     }
+    }
+   ],
+   "hemisphere": {
+    "15.0": {
+     "mean_lit_over_flat": 0.9609092844744842,
+     "frac_dirs_folded_better": 0.3,
+     "mean_lit_mm2": 10690.25,
+     "mean_flat_mm2": 11125.13967002248
+    },
+    "30.0": {
+     "mean_lit_over_flat": 0.8436096335302041,
+     "frac_dirs_folded_better": 0.2,
+     "mean_lit_mm2": 9385.275,
+     "mean_flat_mm2": 11125.13967002248
+    },
+    "54.564": {
+     "mean_lit_over_flat": 0.43499491334088464,
+     "frac_dirs_folded_better": 0.08333333333333333,
+     "mean_lit_mm2": 4839.379166666667,
+     "mean_flat_mm2": 11125.13967002248
+    }
+   },
+   "drag": {
+    "m_total_kg": 3.8660326349307996,
+    "A_tumble_stowed_m2": 0.04209869652678588,
+    "A_tumble_open_m2": 0.047117392858983746,
+    "life_yr_stowed": {
+     "70": 14.379192334017796,
+     "100": 6.362765229295003,
+     "150": 2.5516769336071183,
+     "200": 1.4017796030116358
+    },
+    "life_yr_open": {
+     "70": 12.851471594798083,
+     "100": 5.689253935660506,
+     "150": 2.2833675564681726,
+     "200": 1.2539356605065024
+    },
+    "open_vs_stowed_pct_F150": -10.515021459227459,
+    "nose_on_open_m2": 0.01,
+    "broadside_open_m2": 0.05630027934004495,
+    "edge_on_open_m2": 0.03405
+   },
+   "structural_scaling": {
+    "array_mass_g": 166.03263493079945,
+    "wing_centroid_from_root_mm": 74.16759780014986,
+    "root_moment_Nm_per_g": 0.12080271097150962,
+    "root_force_N_per_g": 1.6287801486711426,
+    "panel_bending_stiffness_ratio_vs_R1p": 1.0,
+    "note": "mass x 9.81 m/s2 x centroid distance for one g applied normal to the wing; no load factor is claimed, because no launch provider or vehicle is defined; not a stress or deflection result"
+   }
+  },
+  "B": {
+   "A": 29304.31437920855,
+   "frac": 0.6061458713071732,
+   "A_active": 17762.68917244469,
+   "P_flat_normal_ideal_W": 11.167288123628795,
+   "P_flat_normal_real_W": 6.565935422140167,
+   "fold_sweep": [
+    {
+     "theta": 0.0,
+     "normal": {
+      "unshaded_mm2": 29304.314379208517,
+      "lit_mm2": 29260.0,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 17735.828194447888,
+      "power_real_W": 6.556006326089995
+     },
+     "x30": {
+      "unshaded_mm2": 25378.280692880202,
+      "lit_mm2": 25410.0,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 15402.166589915272,
+      "power_real_W": 5.693373914762365
+     },
+     "x60": {
+      "unshaded_mm2": 14652.157189604259,
+      "lit_mm2": 14630.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 8867.914097223944,
+      "power_real_W": 3.2780031630449975
+     },
+     "y30": {
+      "unshaded_mm2": 25378.280692880202,
+      "lit_mm2": 25341.25,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 15360.494061262903,
+      "power_real_W": 5.6779697645600855
+     },
+     "y60": {
+      "unshaded_mm2": 14652.157189604259,
+      "lit_mm2": 14631.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 8868.520243095252,
+      "power_real_W": 3.2782272234115766
+     }
+    },
+    {
+     "theta": 15.0,
+     "normal": {
+      "unshaded_mm2": 28170.86102348199,
+      "lit_mm2": 28169.75,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 17074.977658255244,
+      "power_real_W": 6.311724511427671
+     },
+     "x30": {
+      "unshaded_mm2": 24419.363188063155,
+      "lit_mm2": 24419.75,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 14801.930640853343,
+      "power_real_W": 5.4714981367579005
+     },
+     "x60": {
+      "unshaded_mm2": 14124.716706720457,
+      "lit_mm2": 14121.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 8559.385848728592,
+      "power_real_W": 3.163956436456487
+     },
+     "y30": {
+      "unshaded_mm2": 23857.512759864054,
+      "lit_mm2": 23857.5,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 14461.125124710885,
+      "power_real_W": 5.345520195649079
+     },
+     "y60": {
+      "unshaded_mm2": 13151.56321882536,
+      "lit_mm2": 13152.75,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 7972.485108835423,
+      "power_real_W": 2.9470099865167527
+     }
+    },
+    {
+     "theta": 30.0,
+     "normal": {
+      "unshaded_mm2": 24811.626004465936,
+      "lit_mm2": 24839.75,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 15056.511906802356,
+      "power_real_W": 5.565603490720914
+     },
+     "x30": {
+      "unshaded_mm2": 21536.37112096587,
+      "lit_mm2": 21535.0,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 13053.351338599976,
+      "power_real_W": 4.825139994270269
+     },
+     "x60": {
+      "unshaded_mm2": 12490.462987706074,
+      "lit_mm2": 12484.25,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 7567.276593866577,
+      "power_real_W": 2.797225631458955
+     },
+     "y30": {
+      "unshaded_mm2": 20464.28421815817,
+      "lit_mm2": 20487.5,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 12418.413538405712,
+      "power_real_W": 4.590436760279179
+     },
+     "y60": {
+      "unshaded_mm2": 10633.554001913959,
+      "lit_mm2": 10646.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 6453.028945936167,
+      "power_real_W": 2.3853466625958335
+     }
+    },
+    {
+     "theta": 45.0,
+     "normal": {
+      "unshaded_mm2": 19300.01887914853,
+      "lit_mm2": 19327.25,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 11715.132791221564,
+      "power_real_W": 4.330470719956352
+     },
+     "x30": {
+      "unshaded_mm2": 16798.956628334996,
+      "lit_mm2": 16800.0,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 10183.250637960511,
+      "power_real_W": 3.7642141585205713
+     },
+     "x60": {
+      "unshaded_mm2": 9796.62751527364,
+      "lit_mm2": 9796.5,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 5938.108028260723,
+      "power_real_W": 2.1950073811873083
+     },
+     "y30": {
+      "unshaded_mm2": 15335.73386577984,
+      "lit_mm2": 15360.75,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 9310.855192681662,
+      "power_real_W": 3.4417352759223134
+     },
+     "y60": {
+      "unshaded_mm2": 11298.992606758342,
+      "lit_mm2": 8283.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 5020.706252037316,
+      "power_real_W": 1.855892016370589
+     }
+    },
+    {
+     "theta": 55.0,
+     "normal": {
+      "unshaded_mm2": 14359.063741269123,
+      "lit_mm2": 14354.0,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 8700.617836743164,
+      "power_real_W": 3.2161625018693023
+     },
+     "x30": {
+      "unshaded_mm2": 12556.206682523267,
+      "lit_mm2": 12557.25,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 7611.525242472001,
+      "power_real_W": 2.813582038219193
+     },
+     "x60": {
+      "unshaded_mm2": 10347.300348986959,
+      "lit_mm2": 7692.75,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 4662.928651498257,
+      "power_real_W": 1.7236403849975668
+     },
+     "y30": {
+      "unshaded_mm2": 10970.53767015791,
+      "lit_mm2": 10966.5,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 6647.298697690116,
+      "power_real_W": 2.4571580100842767
+     },
+     "y60": {
+      "unshaded_mm2": 10688.143172797632,
+      "lit_mm2": 6152.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 3729.0094002817295,
+      "power_real_W": 1.3784193751915805
+     }
+    },
+    {
+     "theta": 60.0,
+     "normal": {
+      "unshaded_mm2": 11373.859172923207,
+      "lit_mm2": 11358.0,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 6884.604806306874,
+      "power_real_W": 2.5448776435998006
+     },
+     "x30": {
+      "unshaded_mm2": 9996.669058517542,
+      "lit_mm2": 9999.25,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 6061.004103668252,
+      "power_real_W": 2.2404356205111204
+     },
+     "x60": {
+      "unshaded_mm2": 11014.997760446002,
+      "lit_mm2": 6434.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 3899.9425359903526,
+      "power_real_W": 1.4416043985667475
+     },
+     "y30": {
+      "unshaded_mm2": 8442.900842415558,
+      "lit_mm2": 8431.25,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 5110.567377458604,
+      "power_real_W": 1.889108965715867
+     },
+     "y60": {
+      "unshaded_mm2": 9749.022148219885,
+      "lit_mm2": 4868.75,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 2951.1727109267995,
+      "power_real_W": 1.0908939097795851
+     }
+    },
+    {
+     "theta": 64.6898,
+     "normal": {
+      "unshaded_mm2": 7999.114414898346,
+      "lit_mm2": 7982.75,
+      "flat_mm2": 29304.31437920855,
+      "effective_illuminated_active_mm2": 4838.710954177337,
+      "power_real_W": 1.7886178913053628
+     },
+     "x30": {
+      "unshaded_mm2": 9246.56113195315,
+      "lit_mm2": 7339.0,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 4448.504549523344,
+      "power_real_W": 1.6443790303203851
+     },
+     "x60": {
+      "unshaded_mm2": 11952.471433346398,
+      "lit_mm2": 4983.0,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 3020.424876723644,
+      "power_real_W": 1.116492806661191
+     },
+     "y30": {
+      "unshaded_mm2": 6593.424674298915,
+      "lit_mm2": 5925.0,
+      "flat_mm2": 25378.280692880217,
+      "effective_illuminated_active_mm2": 3591.414287495001,
+      "power_real_W": 1.3275576719782374
+     },
+     "y60": {
+      "unshaded_mm2": 7991.954639664701,
+      "lit_mm2": 3420.75,
+      "flat_mm2": 14652.157189604279,
+      "effective_illuminated_active_mm2": 2073.473489274013,
+      "power_real_W": 0.7664544989737645
+     }
+    }
+   ],
+   "hemisphere": {
+    "15.0": {
+     "mean_lit_over_flat": 0.9650214402126011,
+     "frac_dirs_folded_better": 0.25,
+     "mean_lit_mm2": 14139.645833333334,
+     "mean_flat_mm2": 14652.157189604275
+    },
+    "30.0": {
+     "mean_lit_over_flat": 0.8614604664234815,
+     "frac_dirs_folded_better": 0.18333333333333332,
+     "mean_lit_mm2": 12622.254166666668,
+     "mean_flat_mm2": 14652.157189604275
+    },
+    "64.69": {
+     "mean_lit_over_flat": 0.32389485533914797,
+     "frac_dirs_folded_better": 0.05,
+     "mean_lit_mm2": 4745.758333333333,
+     "mean_flat_mm2": 14652.157189604275
+    }
+   },
+   "drag": {
+    "m_total_kg": 3.8874248144229386,
+    "A_tumble_stowed_m2": 0.04203939318112649,
+    "A_tumble_open_m2": 0.049779683069859325,
+    "life_yr_stowed": {
+     "70": 14.483230663928817,
+     "100": 6.406570841889117,
+     "150": 2.568104038329911,
+     "200": 1.4127310061601643
+    },
+    "life_yr_open": {
+     "70": 12.232717316906228,
+     "100": 5.415468856947296,
+     "150": 2.1738535249828885,
+     "200": 1.1937029431895962
+    },
+    "open_vs_stowed_pct_F150": -15.351812366737738,
+    "nose_on_open_m2": 0.01,
+    "broadside_open_m2": 0.06335431437920853,
+    "edge_on_open_m2": 0.03405
+   },
+   "structural_scaling": {
+    "array_mass_g": 187.4248144229383,
+    "wing_centroid_from_root_mm": 76.11510228365857,
+    "root_moment_Nm_per_g": 0.1399480760081202,
+    "root_force_N_per_g": 1.838637429489025,
+    "panel_bending_stiffness_ratio_vs_R1p": 1.0,
+    "note": "mass x 9.81 m/s2 x centroid distance for one g applied normal to the wing; no load factor is claimed, because no launch provider or vehicle is defined; not a stress or deflection result"
+   }
+  },
+  "C": {
+   "A": 27908.870837341477,
+   "frac": 0.6940322504040624,
+   "A_active": 19369.656433476415,
+   "P_flat_normal_ideal_W": 10.63551249869409,
+   "P_flat_normal_real_W": 7.159947013459115,
+   "fold_sweep": [
+    {
+     "theta": 0.0,
+     "normal": {
+      "unshaded_mm2": 27908.87083734149,
+      "lit_mm2": 27900.0,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 19363.49978627334,
+      "power_real_W": 7.157671223596453
+     },
+     "x30": {
+      "unshaded_mm2": 24169.791136076412,
+      "lit_mm2": 24210.0,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 16802.52078228235,
+      "power_real_W": 6.211011481120794
+     },
+     "x60": {
+      "unshaded_mm2": 13954.435418670751,
+      "lit_mm2": 13950.0,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 9681.74989313667,
+      "power_real_W": 3.5788356117982265
+     },
+     "y30": {
+      "unshaded_mm2": 24169.791136076412,
+      "lit_mm2": 24162.5,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 16769.554250388155,
+      "power_real_W": 6.19882548172578
+     },
+     "y60": {
+      "unshaded_mm2": 13954.435418670751,
+      "lit_mm2": 13950.0,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 9681.74989313667,
+      "power_real_W": 3.5788356117982265
+     }
+    },
+    {
+     "theta": 15.0,
+     "normal": {
+      "unshaded_mm2": 26829.39145093524,
+      "lit_mm2": 26862.75,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 18643.614834541728,
+      "power_real_W": 6.891567478912745
+     },
+     "x30": {
+      "unshaded_mm2": 23234.934564586965,
+      "lit_mm2": 23235.0,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 16125.839338138388,
+      "power_real_W": 5.960877809328444
+     },
+     "x60": {
+      "unshaded_mm2": 13414.695725467625,
+      "lit_mm2": 13415.75,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 9310.9631633583,
+      "power_real_W": 3.441775187023803
+     },
+     "y30": {
+      "unshaded_mm2": 23234.934564586965,
+      "lit_mm2": 23263.25,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 16145.445749212304,
+      "power_real_W": 5.968125272126529
+     },
+     "y60": {
+      "unshaded_mm2": 13414.695725467633,
+      "lit_mm2": 13430.75,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 9321.37364711436,
+      "power_real_W": 3.4456233973590704
+     }
+    },
+    {
+     "theta": 30.0,
+     "normal": {
+      "unshaded_mm2": 23630.120004253247,
+      "lit_mm2": 23616.25,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 16390.439133604938,
+      "power_real_W": 6.058686488683144
+     },
+     "x30": {
+      "unshaded_mm2": 20464.28421815817,
+      "lit_mm2": 20463.5,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 14202.32895614353,
+      "power_real_W": 5.249856813048961
+     },
+     "x60": {
+      "unshaded_mm2": 11815.060002126633,
+      "lit_mm2": 11808.25,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 8195.30632083377,
+      "power_real_W": 3.0293753127610326
+     },
+     "y30": {
+      "unshaded_mm2": 20464.284218158165,
+      "lit_mm2": 20452.5,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 14194.694601389085,
+      "power_real_W": 5.247034792136432
+     },
+     "y60": {
+      "unshaded_mm2": 11815.060002126622,
+      "lit_mm2": 11807.75,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 8194.959304708567,
+      "power_real_W": 3.0292470390831903
+     }
+    },
+    {
+     "theta": 45.0,
+     "normal": {
+      "unshaded_mm2": 18380.97036109383,
+      "lit_mm2": 18392.75,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 12765.161673619317,
+      "power_real_W": 4.718611376265364
+     },
+     "x30": {
+      "unshaded_mm2": 15918.387278916074,
+      "lit_mm2": 15916.25,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 11046.390805493658,
+      "power_real_W": 4.083271849912797
+     },
+     "x60": {
+      "unshaded_mm2": 9190.485180546913,
+      "lit_mm2": 9191.0,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 6378.850413463737,
+      "power_real_W": 2.357926746095878
+     },
+     "y30": {
+      "unshaded_mm2": 15918.387278916087,
+      "lit_mm2": 15926.25,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 11053.331127997699,
+      "power_real_W": 4.085837323469641
+     },
+     "y60": {
+      "unshaded_mm2": 12554.436229731491,
+      "lit_mm2": 10318.25,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 7161.198267731716,
+      "power_real_W": 2.6471197527911863
+     }
+    },
+    {
+     "theta": 55.0,
+     "normal": {
+      "unshaded_mm2": 13675.298801208693,
+      "lit_mm2": 13680.0,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 9494.361185527572,
+      "power_real_W": 3.509567825763422
+     },
+     "x30": {
+      "unshaded_mm2": 11843.156166189616,
+      "lit_mm2": 11844.0,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 8220.117973785715,
+      "power_real_W": 3.038546880726752
+     },
+     "x60": {
+      "unshaded_mm2": 9700.594077175276,
+      "lit_mm2": 7465.25,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 5181.124257328926,
+      "power_real_W": 1.91519014702342
+     },
+     "y30": {
+      "unshaded_mm2": 11843.156166189618,
+      "lit_mm2": 11846.75,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 8222.026562474326,
+      "power_real_W": 3.0392523859548843
+     },
+     "y60": {
+      "unshaded_mm2": 11875.714636441815,
+      "lit_mm2": 8520.25,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 5913.3282815052125,
+      "power_real_W": 2.1858476072705257
+     }
+    },
+    {
+     "theta": 60.0,
+     "normal": {
+      "unshaded_mm2": 10832.246831355435,
+      "lit_mm2": 10845.0,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 7526.779755632057,
+      "power_real_W": 2.782256072397976
+     },
+     "x30": {
+      "unshaded_mm2": 9381.000936017292,
+      "lit_mm2": 9381.0,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 6510.716541040509,
+      "power_real_W": 2.406670743675926
+     },
+     "x60": {
+      "unshaded_mm2": 10326.56040041813,
+      "lit_mm2": 6447.75,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 4474.946442542793,
+      "power_real_W": 1.6541532126144811
+     },
+     "y30": {
+      "unshaded_mm2": 9381.00093601729,
+      "lit_mm2": 9392.0,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 6518.350895794953,
+      "power_real_W": 2.4094927645884545
+     },
+     "y60": {
+      "unshaded_mm2": 10832.24683135543,
+      "lit_mm2": 7230.0,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 5017.853170421371,
+      "power_real_W": 1.8548373815986505
+     }
+    },
+    {
+     "theta": 64.6898,
+     "normal": {
+      "unshaded_mm2": 7618.2042046651,
+      "lit_mm2": 7623.0,
+      "flat_mm2": 27908.870837341477,
+      "effective_illuminated_active_mm2": 5290.607844830168,
+      "power_real_W": 1.9556604923826437
+     },
+     "x30": {
+      "unshaded_mm2": 8668.651061206083,
+      "lit_mm2": 7150.5,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 4962.677606514248,
+      "power_real_W": 1.834441866821736
+     },
+     "x60": {
+      "unshaded_mm2": 11205.441968762252,
+      "lit_mm2": 5219.75,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 3622.6748390466046,
+      "power_real_W": 1.3391130598339636
+     },
+     "y30": {
+      "unshaded_mm2": 7326.027415887681,
+      "lit_mm2": 6838.5,
+      "flat_mm2": 24169.791136076397,
+      "effective_illuminated_active_mm2": 4746.13954438818,
+      "power_real_W": 1.7543990918481844
+     },
+     "y60": {
+      "unshaded_mm2": 8879.94959962745,
+      "lit_mm2": 5494.5,
+      "flat_mm2": 13954.435418670742,
+      "effective_illuminated_active_mm2": 3813.3601998451204,
+      "power_real_W": 1.4095994458082692
+     }
+    }
+   ],
+   "hemisphere": {
+    "15.0": {
+     "mean_lit_over_flat": 0.9687314172462377,
+     "frac_dirs_folded_better": 0.15,
+     "mean_lit_mm2": 13518.1,
+     "mean_flat_mm2": 13954.435418670739
+    },
+    "30.0": {
+     "mean_lit_over_flat": 0.8748371372301798,
+     "frac_dirs_folded_better": 0.2,
+     "mean_lit_mm2": 12207.858333333334,
+     "mean_flat_mm2": 13954.435418670739
+    },
+    "64.69": {
+     "mean_lit_over_flat": 0.37317853980432736,
+     "frac_dirs_folded_better": 0.1,
+     "mean_lit_mm2": 5207.495833333333,
+     "mean_flat_mm2": 13954.435418670739
+    }
+   },
+   "drag": {
+    "m_total_kg": 3.8728755615071035,
+    "A_tumble_stowed_m2": 0.04201900435551732,
+    "A_tumble_open_m2": 0.04932076774628813,
+    "life_yr_stowed": {
+     "70": 14.433949349760438,
+     "100": 6.38466803559206,
+     "150": 2.5626283367556466,
+     "200": 1.4072553045859
+    },
+    "life_yr_open": {
+     "70": 12.2984257357974,
+     "100": 5.4428473648186175,
+     "150": 2.184804928131417,
+     "200": 1.2046543463381245
+    },
+    "open_vs_stowed_pct_F150": -14.743589743589736,
+    "nose_on_open_m2": 0.01,
+    "broadside_open_m2": 0.061958870837341466,
+    "edge_on_open_m2": 0.03405
+   },
+   "structural_scaling": {
+    "array_mass_g": 172.87556150710347,
+    "wing_centroid_from_root_mm": 77.52464121483743,
+    "root_moment_Nm_per_g": 0.13147475678919374,
+    "root_force_N_per_g": 1.6959092583846853,
+    "panel_bending_stiffness_ratio_vs_R1p": 1.0,
+    "note": "mass x 9.81 m/s2 x centroid distance for one g applied normal to the wing; no load factor is claimed, because no launch provider or vehicle is defined; not a stress or deflection result"
+   }
+  }
+ },
+ "A_body_tumble_m2": 0.03905022032668171,
+ "drag_assumptions": {
+  "m_bus_kg": 3.7,
+  "Cd": 2.2,
+  "mounting": "wing root on the +X face, as in the R1 drag model",
+  "tumbling_directions": 200,
+  "orbit": "500 km circular, NRLMSIS 21 June 2026, Ap 15, constant F10.7"
+ },
+ "bare_bus_life_yr": {
+  "70": 14.839151266255989,
+  "100": 6.565366187542779,
+  "150": 2.6338124572210813,
+  "200": 1.4455852156057496
+ }
+}

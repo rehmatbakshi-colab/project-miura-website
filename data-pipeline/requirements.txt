@@ -3,3 +3,7 @@ scipy>=1.13
 shapely>=2.0
 matplotlib>=3.8
 pymsis>=0.13
+
+# CAD build (cad/), separate from the analysis pipeline
+cadquery>=2.4
+trimesh>=4.0

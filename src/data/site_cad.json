@@ -1,0 +1,378 @@
+{
+ "designs": {
+  "R0": {
+   "states": {
+    "stowed": {
+     "theta": 45.70738711393797,
+     "solid_bbox": {
+      "W": 287.2865154181487,
+      "L": 158.8734914568745,
+      "H": 13.934414273796358
+     },
+     "kinematic_extent": {
+      "W": 287.50948971475543,
+      "L": 159.7776051296886,
+      "H": 16.315655481219753
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 176
+    },
+    "deployed": {
+     "theta": 0.0,
+     "solid_bbox": {
+      "W": 397.43803502642004,
+      "L": 192.61121117557167,
+      "H": 2.0000001
+     },
+     "kinematic_extent": {
+      "W": 397.93803482642,
+      "L": 193.5515742082448,
+      "H": 2.0
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": null,
+     "pairs_tested": null
+    }
+   },
+   "limit_check": {
+    "limit_minus_0p05": {
+     "theta": 46.15738711393797,
+     "overlap_mm3": 0.0
+    },
+    "limit_plus_0p30": {
+     "theta": 46.507387113937966,
+     "overlap_mm3": 3.623553887437123
+    }
+   },
+   "cad_vs_python": {
+    "facets_cad": 64,
+    "facets_expected": 64,
+    "shape_types": 2,
+    "volume_cad_mm3": 92845.6274305183,
+    "volume_python_mm3": 92846.360811031,
+    "volume_diff_pct": -0.0007898861153932124,
+    "top_area_cad_mm2": 61129.38505940325,
+    "top_area_python_mm2": 61129.38505940326,
+    "top_area_diff_pct": -2.220446049250313e-14,
+    "pattern_area_mm2": 63670.0855722272,
+    "panel_mass_Al_g": 250.68319406239942,
+    "density_g_per_mm3": 0.0027,
+    "hinge_pins": 112
+   }
+  },
+  "R1p": {
+   "states": {
+    "stowed": {
+     "theta": 49.83073189307721,
+     "solid_bbox": {
+      "W": 99.55512149345691,
+      "L": 98.16641324296117,
+      "H": 22.50218799933429
+     },
+     "kinematic_extent": {
+      "W": 99.69595050736325,
+      "L": 99.07828340864206,
+      "H": 23.924263739288822
+     },
+     "fits_100x100x30_solid_bbox": true,
+     "interference_mm3": 0.0,
+     "pairs_tested": 40
+    },
+    "partial": {
+     "theta": 33.220487928718136,
+     "solid_bbox": {
+      "W": 148.3936134960285,
+      "L": 116.19144612718273,
+      "H": 16.180503927715584
+     },
+     "kinematic_extent": {
+      "W": 148.75384106651694,
+      "L": 117.09912813226308,
+      "H": 17.43587200538363
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 24
+    },
+    "intermediate": {
+     "theta": 16.610243964359068,
+     "solid_bbox": {
+      "W": 161.96687345837518,
+      "L": 128.65127788338685,
+      "H": 8.497253897235195
+     },
+     "kinematic_extent": {
+      "W": 162.41640500697466,
+      "L": 129.58116021508863,
+      "H": 9.575791065991192
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 24
+    },
+    "deployed": {
+     "theta": 0.0,
+     "solid_bbox": {
+      "W": 165.30751471100837,
+      "L": 133.03945955409552,
+      "H": 1.0000001
+     },
+     "kinematic_extent": {
+      "W": 165.80751451100832,
+      "L": 133.97982258676868,
+      "H": 1.0
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 24
+    }
+   },
+   "limit_check": {
+    "limit_minus_0p05": {
+     "theta": 50.28073189307721,
+     "overlap_mm3": 0.0
+    },
+    "limit_plus_0p30": {
+     "theta": 50.630731893077204,
+     "overlap_mm3": 0.0102704739255153
+    }
+   },
+   "cad_vs_python": {
+    "facets_cad": 32,
+    "facets_expected": 32,
+    "shape_types": 2,
+    "volume_cad_mm3": 15478.859136868543,
+    "volume_python_mm3": 15478.968400415872,
+    "volume_diff_pct": -0.0007058839097129344,
+    "top_area_cad_mm2": 19026.55148490904,
+    "top_area_python_mm2": 19026.551484909032,
+    "top_area_diff_pct": 4.440892098500626e-14,
+    "pattern_area_mm2": 19896.901741321002,
+    "panel_mass_Al_g": 41.79291966954507,
+    "density_g_per_mm3": 0.0027,
+    "hinge_pins": 52
+   }
+  },
+  "R2": {
+   "states": {
+    "stowed": {
+     "theta": 64.68977304137903,
+     "solid_bbox": {
+      "W": 96.8726532710516,
+      "L": 95.77563933412918,
+      "H": 24.165951286855105
+     },
+     "kinematic_extent": {
+      "W": 97.19759534164177,
+      "L": 96.69765215545125,
+      "H": 25.86017199604699
+     },
+     "fits_100x100x30_solid_bbox": true,
+     "interference_mm3": 0.0,
+     "pairs_tested": 99
+    },
+    "partial": {
+     "theta": 43.12651536091935,
+     "solid_bbox": {
+      "W": 142.47392125906464,
+      "L": 148.03823728378794,
+      "H": 18.32231847345274
+     },
+     "kinematic_extent": {
+      "W": 143.11080940933186,
+      "L": 148.93050655906328,
+      "H": 19.79931914454203
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 54
+    },
+    "intermediate": {
+     "theta": 21.563257680459675,
+     "solid_bbox": {
+      "W": 149.93380903464444,
+      "L": 184.64761309885404,
+      "H": 9.905724197507237
+     },
+     "kinematic_extent": {
+      "W": 150.64724276213886,
+      "L": 185.64703669305734,
+      "H": 11.107026466012446
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 54
+    },
+    "deployed": {
+     "theta": 0.0,
+     "solid_bbox": {
+      "W": 151.48020476731722,
+      "L": 197.58525177480553,
+      "H": 1.0000001
+     },
+     "kinematic_extent": {
+      "W": 152.23020456731714,
+      "L": 198.65636257986205,
+      "H": 1.0
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 54
+    }
+   },
+   "limit_check": {
+    "limit_minus_0p05": {
+     "theta": 65.13977304137903,
+     "overlap_mm3": 0.0
+    },
+    "limit_plus_0p30": {
+     "theta": 65.48977304137902,
+     "overlap_mm3": 1.5038678436000796
+    }
+   },
+   "cad_vs_python": {
+    "facets_cad": 63,
+    "facets_expected": 63,
+    "shape_types": 2,
+    "volume_cad_mm3": 19738.481666534484,
+    "volume_python_mm3": 19738.831838275793,
+    "volume_diff_pct": -0.001774024644307648,
+    "top_area_cad_mm2": 27192.151179020664,
+    "top_area_python_mm2": 27192.151179020664,
+    "top_area_diff_pct": 0.0,
+    "pattern_area_mm2": 29304.31437920855,
+    "panel_mass_Al_g": 53.29390049964311,
+    "density_g_per_mm3": 0.0027,
+    "hinge_pins": 110
+   }
+  },
+  "RA": {
+   "states": {
+    "stowed": {
+     "theta": 54.564403720248166,
+     "solid_bbox": {
+      "W": 98.39988613610957,
+      "L": 97.57163346643286,
+      "H": 24.020174090597173
+     },
+     "kinematic_extent": {
+      "W": 98.58274228273561,
+      "L": 98.30434754010622,
+      "H": 25.44303241311963
+     },
+     "fits_100x100x30_solid_bbox": true,
+     "interference_mm3": 0.0,
+     "pairs_tested": 48
+    },
+    "deployed": {
+     "theta": 0.0,
+     "solid_bbox": {
+      "W": 147.83519580029977,
+      "L": 155.74046233782724,
+      "H": 1.0000001
+     },
+     "kinematic_extent": {
+      "W": 148.3351956002997,
+      "L": 156.57260187900246,
+      "H": 1.0
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 48
+    }
+   },
+   "limit_check": {
+    "limit_minus_0p05": {
+     "theta": 55.01440372024817,
+     "overlap_mm3": 0.0
+    },
+    "limit_plus_0p30": {
+     "theta": 55.36440372024816,
+     "overlap_mm3": 0.003649011485231643
+    }
+   },
+   "cad_vs_python": {
+    "facets_cad": 60,
+    "facets_expected": 60,
+    "shape_types": 2,
+    "volume_cad_mm3": 15721.889681421426,
+    "volume_python_mm3": 15722.082041902619,
+    "volume_diff_pct": -0.0012235051355169446,
+    "top_area_cad_mm2": 20947.2678908053,
+    "top_area_python_mm2": 20947.267890805295,
+    "top_area_diff_pct": 2.220446049250313e-14,
+    "pattern_area_mm2": 22250.27934004496,
+    "panel_mass_Al_g": 42.449102139837855,
+    "density_g_per_mm3": 0.0027,
+    "hinge_pins": 103
+   }
+  },
+  "RC": {
+   "states": {
+    "stowed": {
+     "theta": 64.68977304137903,
+     "solid_bbox": {
+      "W": 98.6726087403413,
+      "L": 97.97403464403291,
+      "H": 26.42596692285939
+     },
+     "kinematic_extent": {
+      "W": 98.99755081093144,
+      "L": 98.95376753909568,
+      "H": 28.120187632051262
+     },
+     "fits_100x100x30_solid_bbox": true,
+     "interference_mm3": 0.0,
+     "pairs_tested": 54
+    },
+    "deployed": {
+     "theta": 0.0,
+     "solid_bbox": {
+      "W": 154.2992826296749,
+      "L": 188.33444313639933,
+      "H": 1.0000001
+     },
+     "kinematic_extent": {
+      "W": 155.04928242967486,
+      "L": 189.40555394145588,
+      "H": 1.0
+     },
+     "fits_100x100x30_solid_bbox": false,
+     "interference_mm3": 0.0,
+     "pairs_tested": 30
+    }
+   },
+   "limit_check": {
+    "limit_minus_0p05": {
+     "theta": 65.13977304137903,
+     "overlap_mm3": 0.0
+    },
+    "limit_plus_0p30": {
+     "theta": 65.48977304137902,
+     "overlap_mm3": 2.8206784348451204
+    }
+   },
+   "cad_vs_python": {
+    "facets_cad": 36,
+    "facets_expected": 36,
+    "shape_types": 2,
+    "volume_cad_mm3": 20812.76149722895,
+    "volume_python_mm3": 20812.961595366825,
+    "volume_diff_pct": -0.0009614111713962536,
+    "top_area_cad_mm2": 26377.92043723412,
+    "top_area_python_mm2": 26377.920437234112,
+    "top_area_diff_pct": 2.220446049250313e-14,
+    "pattern_area_mm2": 27908.870837341477,
+    "panel_mass_Al_g": 56.19445604251816,
+    "density_g_per_mm3": 0.0027,
+    "hinge_pins": 60
+   }
+  }
+ },
+ "release": {
+  "miura_cad_glb_R1p_R2.zip": 1223898,
+  "miura_cad_step_R1p_R2.zip": 2583147,
+  "miura_cad_stl_R1p_R2.zip": 3493136
+ }
+}
